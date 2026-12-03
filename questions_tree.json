@@ -1082,7 +1082,7 @@
           "ru": "Активно демонтировать системные предрассудки, привилегии и социальные иерархии",
           "de": "Systemische Vorurteile, Privilegien und soziale Hierarchien aktiv abbauen",
           "es": "Desmantelar activamente los prejuicios sistémicos, los privilegios y las jerarquías sociales",
-          "next": "social_progressivism"
+          "next": "c_prog_soc"
         },
         {
           "en": "Ground ethics and society in scientific reason, empiricism, and secular human dignity",
@@ -1107,6 +1107,32 @@
           "de": "Eine radikale, avantgardistische Moderne schaffen, die traditionelle Bräuche und bürgerliche Normen überwindet",
           "es": "Crear una modernidad radical y vanguardista que barra tanto las costumbres tradicionales como las normas burguesas",
           "next": "alternative_modernism"
+        }
+      ]
+    },
+    {
+      "id": "c_prog_soc",
+      "en": "How should entrenched social hierarchies and oppressive institutions be overcome?",
+      "uk": "У який спосіб слід подолати закостенілі соціальні ієрархії та репресивні інститути?",
+      "ru": "Каким образом следует преодолевать укоренившиеся социальные иерархии и репрессивные институты?",
+      "de": "Wie sollten verfestigte soziale Hierarchien und unterdrückerische Institutionen überwunden werden?",
+      "es": "¿Cómo deberían superarse las jerarquías sociales arraigadas y las instituciones opresivas?",
+      "options": [
+        {
+          "en": "Through progressive legislation, civil-rights protections, public welfare, and institutional reform",
+          "uk": "Через прогресивне законодавство, захист громадянських прав, соціальний добробут та інституційні реформи",
+          "ru": "Через прогрессивное законодательство, защиту гражданских прав, общественное благосостояние и институциональные реформы",
+          "de": "Durch fortschrittliche Gesetzgebung, Bürgerrechtsschutz, Sozialstaatlichkeit und institutionelle Reformen",
+          "es": "Mediante legislación progresista, protección de derechos civiles, bienestar público y reforma institucional",
+          "next": "social_progressivism"
+        },
+        {
+          "en": "Through revolutionary rupture—uprooting oppressive state and bourgeois institutions rather than reforming them",
+          "uk": "Шляхом революційного розриву — докорінного зламу репресивних державних і буржуазних інститутів замість їх реформування",
+          "ru": "Путём революционного разрыва — коренного слома репрессивных государственных и буржуазных институтов вместо их реформирования",
+          "de": "Durch revolutionären Bruch — unterdrückerische staatliche und bürgerliche Institutionen an der Wurzel zerschlagen statt reformieren",
+          "es": "Mediante una ruptura revolucionaria: demoler de raíz las instituciones estatales y burguesas opresivas en lugar de reformarlas",
+          "next": "revolutionary_progressivism"
         }
       ]
     },
@@ -1335,6 +1361,9 @@
     },
     {
       "id": "social_progressivism"
+    },
+    {
+      "id": "revolutionary_progressivism"
     },
     {
       "id": "conservative_liberalism"
