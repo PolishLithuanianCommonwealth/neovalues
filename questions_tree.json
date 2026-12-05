@@ -824,12 +824,12 @@
           "next": "r_public"
         },
         {
-          "en": "Fund public services strictly through voluntary donations and user fees",
-          "uk": "Фінансувати суспільні послуги виключно за рахунок добровільних внесків і плати за користування",
-          "ru": "Финансировать общественные услуги только за счёт добровольных взносов и платы за пользование",
-          "de": "Öffentliche Dienste ausschließlich durch freiwillige Spenden und Nutzungsgebühren finanzieren",
-          "es": "Financiar los servicios públicos estrictamente mediante donaciones voluntarias y tarifas por uso",
-          "next": "Voluntaryism"
+          "en": "Reject mandatory taxation and state enterprises in favor of voluntary contribution",
+          "uk": "Відмовитися від обов'язкових податків і держпідприємств на користь добровільної участі",
+          "ru": "Отказаться от обязательных налогов и госпредприятий в пользу добровольного участия",
+          "de": "Zwangssteuern und Staatsbetriebe zugunsten freiwilliger Beiträge ablehnen",
+          "es": "Rechazar los impuestos obligatorios y las empresas estatales en favor de la contribución voluntaria",
+          "next": "r_voluntary"
         }
       ]
     },
@@ -966,6 +966,32 @@
           "de": "Boden, Ökosysteme und Infrastruktur als unverkäufliche Allmende durch lokale Nutzerversammlungen verwalten",
           "es": "Gestionar la tierra, los ecosistemas y la infraestructura como bienes comunes inalienables regidos por asambleas locales",
           "next": "commons_stewardship"
+        }
+      ]
+    },
+    {
+      "id": "r_voluntary",
+      "en": "How should voluntary contribution operate?",
+      "uk": "Як саме має діяти добровільна участь?",
+      "ru": "Каким образом должно действовать добровольное участие?",
+      "de": "Wie soll die freiwillige Beteiligung funktionieren?",
+      "es": "¿Cómo debería funcionar la contribución voluntaria?",
+      "options": [
+        {
+          "en": "Keep money, private property, and markets while funding services through charity, contracts, and user fees",
+          "uk": "Зберегти гроші, приватну власність і ринок, фінансуючи послуги через благодійність, контракти й абонплату",
+          "ru": "Сохранить деньги, частную собственность и рынок, финансируя услуги через благотворительность, контракты и плату за пользование",
+          "de": "Geld, Privateigentum und Märkte beibehalten und Dienste über Spenden, Verträge und Nutzungsgebühren finanzieren",
+          "es": "Mantener el dinero, la propiedad privada y los mercados financiando los servicios mediante caridad, contratos y tarifas de uso",
+          "next": "Voluntaryism"
+        },
+        {
+          "en": "Abolish money, exchange, and private property completely so communities share goods freely according to need",
+          "uk": "Повністю скасувати гроші, обмін і приватну власність, щоб громади вільно ділилися благами за потребами",
+          "ru": "Полностью упразднить деньги, обмен и частную собственность, чтобы общины свободно делились благами по потребностям",
+          "de": "Geld, Tausch und Privateigentum vollständig abschaffen, sodass Gemeinschaften Güter frei nach Bedarf teilen",
+          "es": "Abolir por completo el dinero, el intercambio y la propiedad privada para que las comunidades compartan bienes libremente según las necesidades",
+          "next": "collective_distribution"
         }
       ]
     },
