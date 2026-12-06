@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29" cy="132.29" r="125.38" fill="#0a349c" stroke="#ffffff" stroke-width="5.29" />
+    <path d="M 56.29,112.0 A 76.0,62.0 0 0 1 208.29,112.0" fill="none" stroke="#ffffff" stroke-width="11.0" stroke-linecap="round" />
+    <line x1="132.29" y1="112.0" x2="132.29" y2="182.0" stroke="#ffffff" stroke-width="5.5" stroke-dasharray="10,8" stroke-linecap="round" />
+    <circle cx="90.29" cy="146.0" r="30.0" fill="none" stroke="#ffffff" stroke-width="7.5" />
+    <polygon points="90.29,126.50 95.11,139.37 108.84,139.97 98.09,148.53 101.75,161.78 90.29,154.20 78.83,161.78 82.49,148.53 71.74,139.97 85.47,139.37" fill="#ffffff" />
+    <polygon points="145.29,130.0 175.29,112.0 205.29,130.0" fill="#ffffff" stroke="#ffffff" stroke-width="2.0" stroke-linejoin="round" />
+    <rect x="150.29" y="135.0" width="9.5" height="40.0" rx="2.0" fill="#ffffff" />
+    <rect x="170.54" y="135.0" width="9.5" height="40.0" rx="2.0" fill="#ffffff" />
+    <rect x="190.79" y="135.0" width="9.5" height="40.0" rx="2.0" fill="#ffffff" />
+    <rect x="54.29" y="190.0" width="156.0" height="12.0" rx="6.0" fill="#ffffff" />
+  </g>
+</svg>

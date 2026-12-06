@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29" cy="132.29" r="125.38" fill="#730403" stroke="#facb05" stroke-width="5.29" />
+    <polygon points="86.29,92.0 78.29,58.0 106.29,74.0 132.29,46.0 158.29,74.0 186.29,58.0 178.29,92.0" fill="#facb05" stroke="#facb05" stroke-width="3.0" stroke-linejoin="round" />
+    <rect x="86.29" y="97.0" width="92.0" height="10.0" rx="4.0" fill="#facb05" />
+    <line x1="76.29" y1="168.0" x2="104.29" y2="122.0" stroke="#facb05" stroke-width="8.5" stroke-linecap="round" />
+    <polyline points="90.29,125.0 105.29,120.0 108.29,136.0" fill="none" stroke="#facb05" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="132.29" y1="168.0" x2="132.29" y2="118.0" stroke="#facb05" stroke-width="8.5" stroke-linecap="round" />
+    <polyline points="120.29,130.0 132.29,117.0 144.29,130.0" fill="none" stroke="#facb05" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="188.29" y1="168.0" x2="160.29" y2="122.0" stroke="#facb05" stroke-width="8.5" stroke-linecap="round" />
+    <polyline points="156.29,136.0 159.29,120.0 174.29,125.0" fill="none" stroke="#facb05" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="56.29,204.0 63.29,182.0 89.29,182.0 96.29,204.0" fill="#facb05" stroke="#facb05" stroke-width="2.0" stroke-linejoin="round" />
+    <polygon points="112.29,204.0 119.29,182.0 145.29,182.0 152.29,204.0" fill="#facb05" stroke="#facb05" stroke-width="2.0" stroke-linejoin="round" />
+    <polygon points="168.29,204.0 175.29,182.0 201.29,182.0 208.29,204.0" fill="#facb05" stroke="#facb05" stroke-width="2.0" stroke-linejoin="round" />
+  </g>
+</svg>

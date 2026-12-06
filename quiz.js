@@ -1,4 +1,6 @@
 let questionsByCategory = {};
+let treeDictionaries = {};
+
 const categoryOrder = [
     "economics",
     "resource_management",
@@ -18,32 +20,63 @@ let history = [];
 let currentNodeId = null;
 let quizLoaded = false;
 
+function getActiveLang() {
+    return (typeof I18n !== 'undefined') ? I18n.currentLanguage : 'en';
+}
+
+function getDefaultLang() {
+    return (typeof I18n !== 'undefined') ? I18n.defaultLanguage : 'en';
+}
+
+async function fetchTreeLocale(lang) {
+    if (treeDictionaries[lang]) {
+        return treeDictionaries[lang];
+    }
+
+    const candidatePaths = [`locales/tree_${lang}.json`, `tree_${lang}.json`];
+    for (const url of candidatePaths) {
+        try {
+            const res = await fetch(url);
+            if (res.ok) {
+                const dict = await res.json();
+                treeDictionaries[lang] = dict;
+                return dict;
+            }
+        } catch (_) {
+            // Try fallback path
+        }
+    }
+
+    console.warn(`Could not load tree translation file for "${lang}".`);
+    treeDictionaries[lang] = {};
+    return treeDictionaries[lang];
+}
+
 function getLocalizedQuestionText(node) {
     if (!node) return "";
-    const lang = (typeof I18n !== 'undefined') ? I18n.currentLanguage : 'en';
-    const defaultLang = (typeof I18n !== 'undefined') ? I18n.defaultLanguage : 'en';
+    const lang = getActiveLang();
+    const defaultLang = getDefaultLang();
 
-    if (typeof node[lang] === 'string' && node[lang].trim() !== "") {
-        return node[lang];
-    }
-    if (typeof node[defaultLang] === 'string' && node[defaultLang].trim() !== "") {
-        return node[defaultLang];
-    }
-    return node.text || "";
+    return treeDictionaries[lang]?.[node.id]
+        || treeDictionaries[defaultLang]?.[node.id]
+        || node[lang]
+        || node[defaultLang]
+        || node.text
+        || node.id;
 }
 
 function getLocalizedOptionText(opt) {
     if (!opt) return "";
-    const lang = (typeof I18n !== 'undefined') ? I18n.currentLanguage : 'en';
-    const defaultLang = (typeof I18n !== 'undefined') ? I18n.defaultLanguage : 'en';
+    const lang = getActiveLang();
+    const defaultLang = getDefaultLang();
 
-    if (typeof opt[lang] === 'string' && opt[lang].trim() !== "") {
-        return opt[lang];
-    }
-    if (typeof opt[defaultLang] === 'string' && opt[defaultLang].trim() !== "") {
-        return opt[defaultLang];
-    }
-    return opt.text || "";
+    return (opt.key && treeDictionaries[lang]?.[opt.key])
+        || (opt.key && treeDictionaries[defaultLang]?.[opt.key])
+        || opt[lang]
+        || opt[defaultLang]
+        || opt.text
+        || opt.key
+        || "";
 }
 
 function updateNamePlaceholder() {
@@ -80,8 +113,12 @@ function beginNamedQuiz() {
     initQuiz();
 }
 
-function initQuiz() {
+async function initQuiz() {
+    const lang = getActiveLang();
+    const defaultLang = getDefaultLang();
+
     if (quizLoaded && Object.keys(questionsByCategory).length > 0) {
+        await fetchTreeLocale(lang);
         startQuizCategory(categoryOrder[currentCategoryIndex]);
         return;
     }
@@ -93,20 +130,26 @@ function initQuiz() {
         return;
     }
 
-    fetch('questions_tree.json')
-        .then(res => res.json())
-        .then(data => {
-            questionsByCategory = data;
-            quizLoaded = true;
-            startQuizCategory(categoryOrder[currentCategoryIndex]);
-        })
-        .catch(err => {
-            console.error("Failed to load questions_tree.json:", err);
-            const questionEl = document.getElementById('question');
-            if (questionEl) {
-                questionEl.innerText = "Error loading question tree. If testing locally, run a local web server (e.g. npm start or npx serve).";
-            }
-        });
+    try {
+        const [treeData] = await Promise.all([
+            fetch('questions_tree.json').then(res => {
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                return res.json();
+            }),
+            fetchTreeLocale(defaultLang),
+            lang !== defaultLang ? fetchTreeLocale(lang) : Promise.resolve()
+        ]);
+
+        questionsByCategory = treeData;
+        quizLoaded = true;
+        startQuizCategory(categoryOrder[currentCategoryIndex]);
+    } catch (err) {
+        console.error("Failed to load questions_tree.json:", err);
+        const questionEl = document.getElementById('question');
+        if (questionEl) {
+            questionEl.innerText = "Error loading question tree. If testing locally, run a local web server (e.g. npm start or npx serve).";
+        }
+    }
 }
 
 function loadCategoryMap(category) {
@@ -235,8 +278,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-window.addEventListener('languageChanged', () => {
+window.addEventListener('languageChanged', async () => {
     updateNamePlaceholder();
+    await fetchTreeLocale(getActiveLang());
     if (currentNodeId && currentQuestions[currentNodeId]) {
         renderNode(currentQuestions[currentNodeId]);
     }

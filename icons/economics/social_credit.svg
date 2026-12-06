@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29" cy="132.29" r="125.38" fill="#008040" stroke="#ffffff" stroke-width="5.29" />
+    <polygon points="113.29,56.0 125.29,44.0 125.29,220.5 113.29,208.5" fill="#ffffff" />
+    <polygon points="151.29,56.0 139.29,44.0 139.29,220.5 151.29,208.5" fill="#ffffff" />
+    <polyline points="78.29,96.0 114.29,132.29 78.29,168.58" fill="none" stroke="#ffffff" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="186.29,96.0 150.29,132.29 186.29,168.58" fill="none" stroke="#ffffff" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

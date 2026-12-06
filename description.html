@@ -164,15 +164,23 @@
 
                 const rawSource = (typeof iconSources !== 'undefined' && iconSources[id]) ? iconSources[id].trim() : "";
                 const isAiGenerated = rawSource.toLowerCase() === "ai" || (typeof aiGeneratedIcons !== 'undefined' && aiGeneratedIcons.includes(id));
+                const isUrl = /^https?:\/\//i.test(rawSource);
 
                 if (isAiGenerated && noSourceSign) {
                     noSourceSign.setAttribute('data-i18n', 'aiGenerated');
                     noSourceSign.innerText = I18n.t("aiGenerated");
                     noSourceSign.style.display = 'block';
-                } else if (rawSource && sourceBtn) {
+                } else if (isUrl && sourceBtn) {
                     currentIconSourceUrl = rawSource;
                     sourceBtn.innerText = I18n.t("iconSource");
                     sourceBtn.style.display = 'inline-block';
+                } else if (rawSource && noSourceSign) {
+                    noSourceSign.removeAttribute('data-i18n');
+                    const madeByLabel = (typeof I18n !== 'undefined' && I18n.t && I18n.t("madeBy") !== "madeBy")
+                        ? I18n.t("madeBy")
+                        : "Made by:";
+                    noSourceSign.innerText = `${madeByLabel} ${rawSource}`;
+                    noSourceSign.style.display = 'block';
                 } else if (noSourceSign) {
                     noSourceSign.setAttribute('data-i18n', 'sourceNotProvided');
                     noSourceSign.innerText = I18n.t("sourceNotProvided");

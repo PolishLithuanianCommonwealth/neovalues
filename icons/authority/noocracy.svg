@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29" cy="132.29" r="125.38" fill="#1b1810" stroke="#eac313" stroke-width="5.29" />
+    <polygon points="104.29,68.0 112.29,46.0 124.29,60.0 132.29,39.0 140.29,60.0 152.29,46.0 160.29,68.0" fill="#eac313" stroke="#eac313" stroke-width="2.0" stroke-linejoin="round" />
+    <ellipse cx="132.29" cy="138.0" rx="52.0" ry="42.0" fill="none" stroke="#eac313" stroke-width="14.0" />
+    <line x1="132.29" y1="78.0" x2="132.29" y2="206.0" stroke="#eac313" stroke-width="14.0" stroke-linecap="round" />
+    <line x1="108.29" y1="206.0" x2="156.29" y2="206.0" stroke="#eac313" stroke-width="10.0" stroke-linecap="round" />
+  </g>
+</svg>

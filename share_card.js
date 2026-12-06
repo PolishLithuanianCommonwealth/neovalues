@@ -19,7 +19,8 @@ const NVShare = {
 
         for (const [cat, shortKey] of Object.entries(this.paramMap)) {
             const val = params.get(shortKey);
-            if (val && typeof categoryValues !== 'undefined' && categoryValues[cat]?.includes(val)) {
+            const isLegacyValid = (cat === 'authority' && val === 'representative_democracy');
+            if (val && typeof categoryValues !== 'undefined' && (categoryValues[cat]?.includes(val) || isLegacyValid)) {
                 parsed[cat] = val;
                 foundAny = true;
             }
@@ -200,7 +201,7 @@ const NVShare = {
         ctx.strokeStyle = 'rgba(255,255,255,0.07)';
         ctx.stroke();
 
-        // Title: NeoValues v4.4
+        // Title: NeoValues v4.5
         ctx.textAlign = 'center';
         ctx.fillStyle = '#f4f4f5';
         ctx.font = "700 78px 'Quicksand', 'Nunito', sans-serif";
@@ -210,7 +211,7 @@ const NVShare = {
         ctx.fillStyle = '#a1a1aa';
         ctx.font = "600 28px 'Quicksand', 'Nunito', sans-serif";
         ctx.textAlign = 'left';
-        ctx.fillText('v4.4', W / 2 - 26 + titleWidth / 2 + 14, 118);
+        ctx.fillText('v4.5', W / 2 - 26 + titleWidth / 2 + 14, 118);
 
         // Load all 9 icons in parallel
         const cats = (typeof categories !== 'undefined') ? categories : Object.keys(this.paramMap);

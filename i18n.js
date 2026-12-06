@@ -1,5 +1,5 @@
 const I18n = {
-    supportedLanguages: ['en', 'uk', 'ru', 'de', 'es'],
+    supportedLanguages: ['en', 'uk', 'ru', 'de', 'es', 'fi', 'sq'],
     defaultLanguage: 'en',
     currentLanguage: 'en',
     languageNames: {
@@ -7,14 +7,18 @@ const I18n = {
         uk: 'Українська',
         ru: 'Русский',
         de: 'Deutsch',
-        es: 'Español'
+        es: 'Español',
+        fi: 'Suomi',
+        sq: 'Shqip'
     },
     languageIcons: {
         en: 'icons/language/en.png',
         uk: 'icons/language/ua.png',
         ru: 'icons/language/ru.png',
         de: 'icons/language/de.png',
-        es: 'icons/language/es.png'
+        es: 'icons/language/es.png',
+        fi: 'icons/language/fi.png',
+        sq: 'icons/language/sq.png'
     },
 
     init() {
