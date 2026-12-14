@@ -182,6 +182,10 @@
           "next": "state_socialism"
         },
         {
+          "key": "e_soc_state_o4",
+          "next": "command_planning"
+        },
+        {
           "key": "e_soc_state_o3",
           "next": "cybernetic_socialism"
         }
@@ -226,6 +230,10 @@
         },
         {
           "key": "e_soc_comm_o2",
+          "next": "e_soc_muni_fed"
+        },
+        {
+          "key": "e_soc_comm_o3",
           "next": "e_soc_free"
         }
       ]
@@ -353,6 +361,10 @@
           "next": "council_planning"
         },
         {
+          "key": "e_soc_plan_o3",
+          "next": "cyber_council_planning"
+        },
+        {
           "key": "e_soc_plan_o2",
           "next": "parecon"
         }
@@ -363,7 +375,7 @@
       "options": [
         {
           "key": "e_soc_free_o1",
-          "next": "free_socialism"
+          "next": "autonomous_commoning"
         },
         {
           "key": "e_soc_free_o2",
@@ -372,6 +384,19 @@
         {
           "key": "e_soc_free_o3",
           "next": "communization"
+        }
+      ]
+    },
+    {
+      "id": "e_soc_muni_fed",
+      "options": [
+        {
+          "key": "e_soc_muni_fed_o1",
+          "next": "municipal_socialism"
+        },
+        {
+          "key": "e_soc_muni_fed_o2",
+          "next": "communal_planning"
         }
       ]
     },
@@ -442,9 +467,6 @@
       "id": "market_socialism"
     },
     {
-      "id": "free_socialism"
-    },
-    {
       "id": "communization"
     },
     {
@@ -503,6 +525,21 @@
     },
     {
       "id": "council_planning"
+    },
+    {
+      "id": "cyber_council_planning"
+    },
+    {
+      "id": "command_planning"
+    },
+    {
+      "id": "autonomous_commoning"
+    },
+    {
+      "id": "municipal_socialism"
+    },
+    {
+      "id": "communal_planning"
     }
   ],
   "resource_management": [
@@ -607,6 +644,10 @@
           "next": "state_enterprise_revenue"
         },
         {
+          "key": "r_pub_rev_o3",
+          "next": "state_rationing"
+        },
+        {
           "key": "r_pub_rev_o2",
           "next": "circulus"
         }
@@ -625,7 +666,7 @@
         },
         {
           "key": "r_pub_post_o3",
-          "next": "collective_distribution"
+          "next": "free_access"
         }
       ]
     },
@@ -638,7 +679,7 @@
         },
         {
           "key": "r_voluntary_o2",
-          "next": "collective_distribution"
+          "next": "free_access"
         }
       ]
     },
@@ -667,9 +708,6 @@
       "id": "Confiscatory_Taxation"
     },
     {
-      "id": "collective_distribution"
-    },
-    {
       "id": "regressive_taxation"
     },
     {
@@ -689,6 +727,12 @@
     },
     {
       "id": "commons_stewardship"
+    },
+    {
+      "id": "free_access"
+    },
+    {
+      "id": "state_rationing"
     }
   ],
   "culture": [

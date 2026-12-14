@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29167" cy="132.29167" r="125.37917" fill="#780a16" stroke="#ffffff" stroke-width="5.29167" />
+    <line x1="132.29" y1="87.29" x2="132.29" y2="69.29" stroke="#3ef2e6" stroke-width="7.0" stroke-linecap="round" />
+    <line x1="171.26" y1="109.79" x2="186.85" y2="100.79" stroke="#3ef2e6" stroke-width="7.0" stroke-linecap="round" />
+    <line x1="171.26" y1="154.79" x2="186.85" y2="163.79" stroke="#3ef2e6" stroke-width="7.0" stroke-linecap="round" />
+    <line x1="132.29" y1="177.29" x2="132.29" y2="195.29" stroke="#3ef2e6" stroke-width="7.0" stroke-linecap="round" />
+    <line x1="93.32" y1="154.79" x2="77.73" y2="163.79" stroke="#3ef2e6" stroke-width="7.0" stroke-linecap="round" />
+    <line x1="93.32" y1="109.79" x2="77.73" y2="100.79" stroke="#3ef2e6" stroke-width="7.0" stroke-linecap="round" />
+    <path d="M 132.29,87.29 L 171.26,109.79 L 171.26,154.79 L 132.29,177.29 L 93.32,154.79 L 93.32,109.79 Z" fill="#4d0610" stroke="#ffd24c" stroke-width="8.5" stroke-linejoin="round" />
+    <circle cx="132.29" cy="87.29" r="5.2" fill="#3ef2e6" />
+    <circle cx="171.26" cy="109.79" r="5.2" fill="#3ef2e6" />
+    <circle cx="171.26" cy="154.79" r="5.2" fill="#3ef2e6" />
+    <circle cx="132.29" cy="177.29" r="5.2" fill="#3ef2e6" />
+    <circle cx="93.32" cy="154.79" r="5.2" fill="#3ef2e6" />
+    <circle cx="93.32" cy="109.79" r="5.2" fill="#3ef2e6" />
+    <path d="M 132.29,109.79 L 137.70,124.85 L 153.69,125.34 L 141.04,135.13 L 145.52,150.49 L 132.29,141.49 L 119.07,150.49 L 123.54,135.13 L 110.89,125.34 L 126.88,124.85 Z" fill="#ffd24c" />
+    <path d="M 114.02,72.52 A 62.5,62.5 0 0 1 150.56,72.52 L 151.40,55.64 Q 132.29,48.79 113.18,55.64 Z" fill="#ffffff" />
+    <circle cx="132.29" cy="35.79" r="10.2" fill="#ffffff" />
+    <path d="M 174.92,86.58 A 62.5,62.5 0 0 1 193.19,118.23 L 208.23,110.52 Q 204.60,90.54 189.12,77.41 Z" fill="#ffffff" />
+    <circle cx="215.86" cy="84.04" r="10.2" fill="#ffffff" />
+    <path d="M 193.19,146.35 A 62.5,62.5 0 0 1 174.92,178.00 L 189.12,187.17 Q 204.60,174.04 208.23,154.07 Z" fill="#ffffff" />
+    <circle cx="215.86" cy="180.54" r="10.2" fill="#ffffff" />
+    <path d="M 150.56,192.06 A 62.5,62.5 0 0 1 114.02,192.06 L 113.18,208.95 Q 132.29,215.79 151.40,208.95 Z" fill="#ffffff" />
+    <circle cx="132.29" cy="228.79" r="10.2" fill="#ffffff" />
+    <path d="M 89.67,178.00 A 62.5,62.5 0 0 1 71.39,146.35 L 56.35,154.07 Q 59.98,174.04 75.46,187.17 Z" fill="#ffffff" />
+    <circle cx="48.72" cy="180.54" r="10.2" fill="#ffffff" />
+    <path d="M 71.39,118.23 A 62.5,62.5 0 0 1 89.67,86.58 L 75.46,77.41 Q 59.98,90.54 56.35,110.52 Z" fill="#ffffff" />
+    <circle cx="48.72" cy="84.04" r="10.2" fill="#ffffff" />
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29167" cy="132.29167" r="125.37917" fill="#591217" stroke="#e0bc6b" stroke-width="5.29167" />
+    <path d="M 56,92 L 132.29,44 L 208.58,92 Z" fill="#e0bc6b" />
+    <path d="M 132.29,58.50 L 135.70,68.31 L 146.08,68.52 L 137.81,74.79 L 140.81,84.73 L 132.29,78.80 L 123.77,84.73 L 126.78,74.79 L 118.50,68.52 L 128.88,68.31 Z" fill="#591217" />
+    <rect x="52" y="95" width="160.58" height="12" rx="3" fill="#ffffff" />
+    <line x1="80" y1="112" x2="80" y2="154" stroke="#e0bc6b" stroke-width="9.0" stroke-linecap="round" />
+    <path d="M 69,144 L 80,158 L 91,144" fill="none" stroke="#e0bc6b" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="132.29" y1="112" x2="132.29" y2="154" stroke="#e0bc6b" stroke-width="9.0" stroke-linecap="round" />
+    <path d="M 121.29,144 L 132.29,158 L 143.29,144" fill="none" stroke="#e0bc6b" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="184.58" y1="112" x2="184.58" y2="154" stroke="#e0bc6b" stroke-width="9.0" stroke-linecap="round" />
+    <path d="M 173.58,144 L 184.58,158 L 195.58,144" fill="none" stroke="#e0bc6b" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="60.00" y="168" width="40" height="10" rx="2.5" fill="#e0bc6b" />
+    <rect x="63.00" y="180" width="34" height="27" rx="3" fill="#ffffff" />
+    <line x1="69.00" y1="193.5" x2="91.00" y2="193.5" stroke="#591217" stroke-width="5.0" stroke-linecap="round" />
+    <rect x="112.29" y="168" width="40" height="10" rx="2.5" fill="#e0bc6b" />
+    <rect x="115.29" y="180" width="34" height="27" rx="3" fill="#ffffff" />
+    <line x1="121.29" y1="193.5" x2="143.29" y2="193.5" stroke="#591217" stroke-width="5.0" stroke-linecap="round" />
+    <rect x="164.58" y="168" width="40" height="10" rx="2.5" fill="#e0bc6b" />
+    <rect x="167.58" y="180" width="34" height="27" rx="3" fill="#ffffff" />
+    <line x1="173.58" y1="193.5" x2="195.58" y2="193.5" stroke="#591217" stroke-width="5.0" stroke-linecap="round" />
+  </g>
+</svg>

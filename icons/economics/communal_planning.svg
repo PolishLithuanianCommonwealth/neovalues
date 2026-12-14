@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29167" cy="132.29167" r="125.37917" fill="#121216" stroke="#e31b2c" stroke-width="5.29167" />
+    <line x1="132.29" y1="72.00" x2="70.80" y2="178.50" stroke="#e31b2c" stroke-width="13.0" stroke-linecap="round" />
+    <line x1="132.29" y1="72.00" x2="132.29" y2="137.00" stroke="#f5c242" stroke-width="7.0" stroke-linecap="round" />
+    <line x1="70.80" y1="178.50" x2="193.78" y2="178.50" stroke="#e31b2c" stroke-width="13.0" stroke-linecap="round" />
+    <line x1="70.80" y1="178.50" x2="132.29" y2="137.00" stroke="#f5c242" stroke-width="7.0" stroke-linecap="round" />
+    <line x1="193.78" y1="178.50" x2="132.29" y2="72.00" stroke="#e31b2c" stroke-width="13.0" stroke-linecap="round" />
+    <line x1="193.78" y1="178.50" x2="132.29" y2="137.00" stroke="#f5c242" stroke-width="7.0" stroke-linecap="round" />
+    <circle cx="132.29" cy="137.00" r="22.5" fill="#e31b2c" stroke="#121216" stroke-width="5.0" />
+    <path d="M 132.29,123.50 L 135.47,132.63 L 145.13,132.83 L 137.43,138.67 L 140.23,147.92 L 132.29,142.40 L 124.36,147.92 L 127.16,138.67 L 119.45,132.83 L 129.12,132.63 Z" fill="#f5c242" />
+    <circle cx="132.29" cy="72.00" r="30.0" fill="#121216" stroke="#e31b2c" stroke-width="8.0" />
+    <path d="M 116.29,71.00 L 132.29,57.00 L 148.29,71.00 L 145.29,71.00 L 145.29,86.00 L 119.29,86.00 L 119.29,71.00 Z" fill="#ffffff" />
+    <path d="M 127.29,86.50 L 127.29,77.00 A 5,5 0 0 1 137.29,77.00 L 137.29,86.50 Z" fill="#121216" />
+    <circle cx="70.80" cy="178.50" r="30.0" fill="#121216" stroke="#e31b2c" stroke-width="8.0" />
+    <path d="M 54.80,177.50 L 70.80,163.50 L 86.80,177.50 L 83.80,177.50 L 83.80,192.50 L 57.80,192.50 L 57.80,177.50 Z" fill="#ffffff" />
+    <path d="M 65.80,193.00 L 65.80,183.50 A 5,5 0 0 1 75.80,183.50 L 75.80,193.00 Z" fill="#121216" />
+    <circle cx="193.78" cy="178.50" r="30.0" fill="#121216" stroke="#e31b2c" stroke-width="8.0" />
+    <path d="M 177.78,177.50 L 193.78,163.50 L 209.78,177.50 L 206.78,177.50 L 206.78,192.50 L 180.78,192.50 L 180.78,177.50 Z" fill="#ffffff" />
+    <path d="M 188.78,193.00 L 188.78,183.50 A 5,5 0 0 1 198.78,183.50 L 198.78,193.00 Z" fill="#121216" />
+  </g>
+</svg>

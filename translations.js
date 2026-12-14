@@ -70,7 +70,6 @@ const TRANSLATIONS = {
             "guild_socialism": "Guild Socialism",
             "syndicalism": "Syndicalism",
             "market_socialism": "Market Socialism",
-            "free_socialism": "Free Socialism",
             "communization": "Communization",
             "utopian_socialism": "Utopian Socialism",
             "mutual_distributism": "Mutual-Distributism",
@@ -88,7 +87,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Flat Taxation",
             "Progressive_Taxation": "Progressive Taxation",
             "Confiscatory_Taxation": "Confiscatory Taxation",
-            "collective_distribution": "Collective Distribution",
             "postmodernism": "Postmodernism",
             "civil_liberalism": "Civil Liberalism",
             "progressivism": "Progressivism",
@@ -231,7 +229,14 @@ const TRANSLATIONS = {
             "digital_commons": "Digital Commons",
             "cosmism": "Cosmism",
             "restorative_justice": "Restorative Justice",
-            "non_territorial_autonomy": "Non-Territorial Autonomy"
+            "non_territorial_autonomy": "Non-Territorial Autonomy",
+            "cyber_council_planning": "Cyber-Council Planning",
+            "autonomous_commoning": "Autonomous Commoning",
+            "municipal_socialism": "Municipal Socialism",
+            "communal_planning": "Communal Federation",
+            "command_planning": "Command Planning",
+            "free_access": "Free Access",
+            "state_rationing": "State Rationing"
         },
         "descriptions": {
             "National Syndicalism": "A synthesis of revolutionary syndicalism and integral nationalism. It advocates for a state organized into worker-run industrial corporations, replacing liberal democracy and class struggle with national unity and productive labor.",
@@ -499,7 +504,6 @@ const TRANSLATIONS = {
             "social_distributism": "A variant of distributism that emphasizes social justice and the common good, often utilizing state mechanisms to ensure property is widely distributed.",
             "distributism": "An economic ideology holding that the world's productive assets should be widely owned rather than concentrated in the hands of the state or a few individuals.",
             "state_socialism": "An economic system where the state owns the means of production and manages the economy centrally. It aims to eliminate private profit in favor of state-led distribution and industrial development.",
-            "free_socialism": "A stateless, anti-authoritarian philosophy advocating for worker-owned cooperatives and decentralized planning. It rejects both private property and state control, favoring voluntary associations and direct democracy.",
             "communization": "A theory suggesting the immediate abolition of the state, money, and social classes during a revolution. Rather than a transition period, it views the act of revolution as the direct creation of communism.",
             "utopian_socialism": "An early socialist school based on moral or visionary grounds rather than class struggle. It envisions ideal, self-sustaining communities established through peaceful persuasion and voluntary cooperation rather than revolution.",
             "agrarian_socialism": "A movement focusing on the redistribution of land to the peasantry and collective farming. It emphasizes rural communal living and views the farmer, rather than the urban worker, as the revolutionary lead.",
@@ -519,7 +523,6 @@ const TRANSLATIONS = {
             "flat_taxation": "A tax system with a constant marginal rate, usually applied to personal or corporate income, where everyone pays the same percentage regardless of earnings.",
             "Progressive_Taxation": "A tax system where the tax rate increases as the taxable amount increases, shifting the burden toward those with higher incomes.",
             "Confiscatory_Taxation": "An extremely high tax rate, often near 100%, above a certain income threshold, intended to redistribute wealth or limit extreme inequality.",
-            "collective_distribution": "An economic principle where goods and services are allocated based on the needs or contributions of the community. It prioritizes shared access over individual ownership to ensure equitable resource management.",
             "regressive_taxation": "A tax system in which the effective tax rate decreases as income or wealth increases—such as uniform per-capita head taxes, payroll caps, or heavy levies on basic necessities—placing a proportionally larger burden on lower-income earners.",
             "state_enterprise_revenue": "A public finance model in which profits, dividends, and resource rents from state-owned enterprises serve as a primary revenue source for public needs and social spending, operating alongside wage labor and supplementary taxation.",
             "postmodernism": "A skeptical worldview that questions \"grand narratives,\" objective truth, and traditional authority, emphasizing the role of language, power, and individual perspective.",
@@ -697,7 +700,14 @@ const TRANSLATIONS = {
             "Libre Socialism": "An anti-capitalist digital-commons philosophy inspired by free-culture pioneers and commons-based peer production. It seeks to generalize the collaborative, non-proprietary logic of free and open-source software to material production, abolishing intellectual property rents and platform monopolies.",
             "Participatory Socialism": "Rooted in Michael Albert and Robin Hahnel's Participatory Economics ('Parecon') alongside Stephen Shalom's 'Parpolity,' it rejects both market competition and central bureaucratic planning. Production and allocation are negotiated iteratively by nested worker and consumer councils using balanced job complexes and effort-based consumption credits.",
             "Platformism": "Formulated in 1926 by Ukrainian and Russian exiles around Nestor Makhno and Peter Arshinov (Dielo Truda) and echoed in Latin American Especifismo, it critiques informal synthesis anarchism. It advocates tightly coordinated anarchist federations bound by theoretical unity, tactical unity, and collective responsibility inside mass working-class struggles.",
-            "Biocosmism": "Inspired by early Soviet Anarcho-Biocosmism (Alexander Svyatogor) alongside Nikolai Fedorov and Alexander Bogdanov, it fuses social revolution with the scientific conquest of death and space. Its twin slogans—immortalism and interplanetarism—treat aging, scarcity, and gravity as material limits to be abolished collectively."
+            "Biocosmism": "Inspired by early Soviet Anarcho-Biocosmism (Alexander Svyatogor) alongside Nikolai Fedorov and Alexander Bogdanov, it fuses social revolution with the scientific conquest of death and space. Its twin slogans—immortalism and interplanetarism—treat aging, scarcity, and gravity as material limits to be abolished collectively.",
+            "cyber_council_planning": "Cyber-Council Planning is a stateless, non-market economic model in which federated workers' and community councils coordinate input-output balances, ecological thresholds, and socially necessary labor-time in real time through open peer-to-peer digital networks—eliminating both market exchange and centralized state planning ministries.",
+            "autonomous_commoning": "Production and social reproduction are organized outside both wage-labor markets and state planning through open-access commoning of automated machinery, shared infrastructure, and the General Intellect, decoupling livelihood from compulsory work hours.",
+            "municipal_socialism": "Land, workshops, utilities, and productive enterprises are municipalized under the direct democratic stewardship of face-to-face neighborhood and town citizen assemblies rather than private firms, central ministries, or competing worker-owned cooperatives.",
+            "communal_planning": "Autonomous local communes and self-managed producer associations coordinate inputs, shared facilities, and social needs horizontally through voluntary federal pacts without currency, market prices, labor vouchers, or state ministries.",
+            "command_planning": "Central state planning ministries direct nationalized heavy industry, investment, and resource allocation through binding multi-year physical output targets, administrative quotas, and mandatory supply schedules.",
+            "free_access": "Goods, housing, care, and productive abundance are taken freely from open communal storehouses and shared facilities according to individual and collective need without money, taxation, ration books, or labor-time accounting.",
+            "state_rationing": "Essential household goods, food staples, housing, and social provisions are allotted directly to citizens by central public-distribution ministries through administrative ration schedules, subsidized quotas, and official supply cards."
         }
     },
     "uk": {
@@ -787,7 +797,6 @@ const TRANSLATIONS = {
             "guild_socialism": "Гільдійський соціалізм",
             "syndicalism": "Синдикалізм",
             "market_socialism": "Ринковий соціалізм",
-            "free_socialism": "Вільний соціалізм",
             "communization": "Комунізація",
             "utopian_socialism": "Утопічний соціалізм",
             "mutual_distributism": "Взаємний дистрибутивізм",
@@ -805,7 +814,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Плоске оподаткування",
             "Progressive_Taxation": "Прогресивне оподаткування",
             "Confiscatory_Taxation": "Конфіскаційне оподаткування",
-            "collective_distribution": "Колективний розподіл",
             "postmodernism": "Постмодернізм",
             "civil_liberalism": "Громадянський лібералізм",
             "progressivism": "Прогресивізм",
@@ -948,7 +956,14 @@ const TRANSLATIONS = {
             "digital_commons": "Цифрові спільні блага",
             "cosmism": "Космізм",
             "restorative_justice": "Відновне правосуддя",
-            "non_territorial_autonomy": "Нетериторіальна автономія"
+            "non_territorial_autonomy": "Нетериторіальна автономія",
+            "cyber_council_planning": "Кібер-радянське планування",
+            "autonomous_commoning": "Автономне спільне виробництво",
+            "municipal_socialism": "Муніципальний соціалізм",
+            "communal_planning": "Федерація комун",
+            "command_planning": "Директивне планування",
+            "free_access": "Вільний доступ",
+            "state_rationing": "Державне нормування"
         },
         "descriptions": {
             "National Syndicalism": "Синтез революційного синдикалізму та інтегрального націоналізму. Ідеологія виступає за державу, організовану у вигляді промислових корпорацій, керованих робітниками, замінюючи ліберальну демократію та класову боротьбу національною єдністю і продуктивною працею.",
@@ -1216,7 +1231,6 @@ const TRANSLATIONS = {
             "social_distributism": "Варіант дистрибутивізму, який підкреслює соціальну справедливість і загальне благо, часто використовуючи державні механізми для забезпечення широкого розподілу власності.",
             "distributism": "Економічна ідеологія, яка стверджує, що світові виробничі активи повинні перебувати в широкому володінні, а не бути зосередженими в руках держави чи кількох осіб.",
             "state_socialism": "Економічна система, за якої держава володіє засобами виробництва та керує економікою централізовано. Вона націлена на усунення приватного прибутку на користь державного розподілу та промислового розвитку.",
-            "free_socialism": "Бездержавна, антиавторитарна філософія, що виступає за кооперативи, які належать працівникам, і децентралізоване планування. Вона відкидає як приватну власність, так і державний контроль, віддаючи перевагу добровільним асоціаціям і прямій демократії.",
             "communization": "Теорія, що передбачає негайне скасування держави, грошей і соціальних класів під час революції. Замість перехідного періоду вона розглядає сам акт революції як пряме створення комунізму.",
             "utopian_socialism": "Рання соціалістична школа, заснована на моральних або умоглядних принципах, а не на класовій боротьбі. Вона передбачає ідеальні, самодостатні громади, створювані шляхом мирного переконання та добровільної співпраці, а не революції.",
             "agrarian_socialism": "Рух, зосереджений на перерозподілі землі селянству та колективному землеробстві. Він робить акцент на сільському общинному житті й розглядає фермера, а не міського робітника, як революційний авангард.",
@@ -1236,7 +1250,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Податкова система з постійною граничною ставкою, що зазвичай застосовується до особистих або корпоративних доходів, за якої кожен сплачує однаковий відсоток незалежно від заробітку.",
             "Progressive_Taxation": "Податкова система, в якій податкова ставка зростає в міру збільшення оподатковуваної суми, перекладаючи тягар на осіб із вищими доходами.",
             "Confiscatory_Taxation": "Надзвичайно висока податкова ставка, часто близька до 100% вище певного порогу доходів, призначена для перерозподілу багатства або обмеження крайньої нерівності.",
-            "collective_distribution": "Економічний принцип, за якого товари та послуги розподіляються на основі потреб або внеску громади. Він ставить спільний доступ вище за індивідуальну власність для забезпечення справедливого управління ресурсами.",
             "regressive_taxation": "Податкова система, у якій ефективна ставка податку зменшується зі зростанням доходу чи багатства — зокрема через фіксовані подушні податки, верхні пороги внесків або високі збори на базові товари, перекладаючи основний тягар на менш забезпечених громадян.",
             "state_enterprise_revenue": "Модель державних фінансів, у якій прибутки, дивіденди та ресурсна рента державних підприємств слугують основним джерелом фінансування суспільних потреб і соціальних витрат за збереження найманої праці та допоміжного оподаткування.",
             "postmodernism": "Скептичний світогляд, який ставить під сумнів «великі наративи», об'єктивну істину та традиційний авторитет, підкреслюючи роль мови, влади та індивідуальної перспективи.",
@@ -1414,7 +1427,14 @@ const TRANSLATIONS = {
             "Libre Socialism": "Антикапіталістична філософія цифрових спільних благ, натхненна рухом вільного програмного забезпечення та одноранговим виробництвом. Вона прагне поширити відкриту некомерційну співпрацю на матеріальне виробництво, скасовуючи ренту інтелектуальної власності й платформні монополії.",
             "Participatory Socialism": "Заснований на моделі партисипативної економіки («Парекон») Майкла Альберта й Робіна Ганела та «Парполітії» Стівена Шалома напрям, що відкидає як ринкову конкуренцію, так і централізовану бюрократію. Виробництво й розподіл узгоджуються ітеративно радами працівників і споживачів із використанням збалансованих трудових комплексів.",
             "Platformism": "Сформульована 1926 року Нестором Махном і Петром Аршиновим («Дело Труда») та розвинена латиноамериканським еспесифізмом течія, що критикує неформальний анархізм синтезу. Вона обстоює згуртовані федерації анархістів на засадах теоретичної й тактичної єдності та колективної відповідальності в масовій класовій боротьбі.",
-            "Biocosmism": "Натхненний ранньорадянським анархо-біокосмізмом (Олександр Святогор), Миколою Федоровим і Олександром Богдановим напрям, що поєднує соціальну революцію з науковою перемогою над смертю й освоєнням космосу. Його гасла — імморталізм та інтерпланетаризм — трактують старіння й дефіцит як матеріальні межі, які слід подолати спільно."
+            "Biocosmism": "Натхненний ранньорадянським анархо-біокосмізмом (Олександр Святогор), Миколою Федоровим і Олександром Богдановим напрям, що поєднує соціальну революцію з науковою перемогою над смертю й освоєнням космосу. Його гасла — імморталізм та інтерпланетаризм — трактують старіння й дефіцит як матеріальні межі, які слід подолати спільно.",
+            "cyber_council_planning": "Кібер-радянське планування — це бездержавна неринкова економічна модель, за якої федеративні робітничі та громадські ради в реальному часі узгоджують міжгалузеві баланси, екологічні межі й суспільно необхідний робочий час через відкриті однорангові цифрові мережі без ринку та центральних держпланів.",
+            "autonomous_commoning": "Виробництво та соціальне відтворення організуються поза ринком найманої праці й державним плануванням через відкрите спільне освоєння автоматизованих машин, інфраструктури та Загального Інтелекту, відокремлюючи добробут від примусового робочого часу.",
+            "municipal_socialism": "Земля, майстерні, комунальні служби та виробничі підприємства муніципалізуються під прямим демократичним управлінням зборів громадян районів і міст, а не приватних фірм, центральних міністерств чи конкуруючих кооперативів.",
+            "communal_planning": "Автономні місцеві комуни та самоврядні асоціації виробників горизонтально узгоджують ресурси, спільні потужності й суспільні потреби через добровільні федеративні угоди без грошей, ринкових цін, трудових ваучерів чи державних міністерств.",
+            "command_planning": "Центральні державні планові міністерства керують націоналізованою важкою промисловістю, інвестиціями та розподілом ресурсів через обов'язкові багаторічні планові показники випуску, адміністративні квоти й графіки постачання.",
+            "free_access": "Блага, житло, турбота та створений достаток вільно беруться з відкритих громадських складів і спільних інституцій відповідно до індивідуальних і колективних потреб без грошей, податків, пайкових книжок чи обліку робочого часу.",
+            "state_rationing": "Товари першої необхідності, продукти харчування, житло та соціальне забезпечення розподіляються громадянам напряму центральними державними міністерствами через адміністративні норми пайків, субсидовані квоти й офіційні картки постачання."
         },
         "ideologyGroups": {
             "Third Position": "Третій шлях",
@@ -1804,7 +1824,6 @@ const TRANSLATIONS = {
             "guild_socialism": "Гильдийский социализм",
             "syndicalism": "Синдикализм",
             "market_socialism": "Рыночный социализм",
-            "free_socialism": "Свободный социализм",
             "communization": "Коммунизация",
             "utopian_socialism": "Утопический социализм",
             "mutual_distributism": "Взаимный дистрибутивизм",
@@ -1822,7 +1841,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Плоское налогообложение",
             "Progressive_Taxation": "Прогрессивное налогообложение",
             "Confiscatory_Taxation": "Конфискационное налогообложение",
-            "collective_distribution": "Коллективное распределение",
             "postmodernism": "Постмодернизм",
             "civil_liberalism": "Гражданский либерализм",
             "progressivism": "Прогрессивизм",
@@ -1965,7 +1983,14 @@ const TRANSLATIONS = {
             "digital_commons": "Цифровое общее достояние",
             "cosmism": "Космизм",
             "restorative_justice": "Восстановительное правосудие",
-            "non_territorial_autonomy": "Нетерриториальная автономия"
+            "non_territorial_autonomy": "Нетерриториальная автономия",
+            "cyber_council_planning": "Кибер-советское планирование",
+            "autonomous_commoning": "Автономное обобществление",
+            "municipal_socialism": "Муниципальный социализм",
+            "communal_planning": "Федерация коммун",
+            "command_planning": "Директивное планирование",
+            "free_access": "Свободный доступ",
+            "state_rationing": "Государственное пайковое снабжение"
         },
         "descriptions": {
             "National Syndicalism": "Синтез революционного синдикализма и интегрального национализма. Идеология выступает за государство, организованное в виде промышленных корпораций, управляемых рабочими, заменяя либеральную демократию и классовую борьбу национальным единством и производительным трудом.",
@@ -2233,7 +2258,6 @@ const TRANSLATIONS = {
             "social_distributism": "Вариант дистрибутивизма, который подчеркивает социальную справедливость и общее благо, часто используя государственные механизмы для обеспечения широкого распределения собственности.",
             "distributism": "Экономическая идеология, утверждающая, что мировые производственные активы должны находиться в широком владении, а не быть сосредоточены в руках государства или нескольких лиц.",
             "state_socialism": "Экономическая система, при которой государство владеет средствами производства и управляет экономикой централизованно. Она нацелена на устранение частной прибыли в пользу государственного распределения и промышленного развития.",
-            "free_socialism": "Безгосударственная, антиавторитарная философия, выступающая за кооперативы, принадлежащие работникам, и децентрализованное планирование. Она отвергает как частную собственность, так и государственный контроль, отдавая предпочтение добровольным ассоциациям и прямой демократии.",
             "communization": "Теория, предполагающая немедленную отмену государства, денег и социальных классов во время революции. Вместо переходного периода она рассматривает сам акт революции как прямое создание коммунизма.",
             "utopian_socialism": "Ранняя социалистическая школа, основанная на моральных или умозрительных принципах, а не на классовой борьбе. Она предполагает идеальные, самодостаточные общины, создаваемые путем мирного убеждения и добровольного сотрудничества, а не революции.",
             "agrarian_socialism": "Движение, сосредоточенное на перераспределении земли крестьянству и коллективном земледелии. Оно делает акцент на сельской общинной жизни и рассматривает фермера, а не городского рабочего, в качестве революционного авангарда.",
@@ -2253,7 +2277,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Налоговая система с постоянной предельной ставкой, обычно применяемая к личным или корпоративным доходам, при которой каждый платит одинаковый процент независимо от заработка.",
             "Progressive_Taxation": "Налоговая система, в которой налоговая ставка увеличивается по мере роста облагаемой суммы, перекладывая бремя на лиц с более высокими доходами.",
             "Confiscatory_Taxation": "Чрезвычайно высокая налоговая ставка, часто близкая к 100% выше определенного порога доходов, предназначенная для перераспределения богатства или ограничения крайнего неравенства.",
-            "collective_distribution": "Экономический принцип, при котором товары и услуги распределяются на основе потребностей или вклада общины. Он ставит совместный доступ выше индивидуальной собственности для обеспечения справедливого управления ресурсами.",
             "regressive_taxation": "Налоговая система, при которой эффективная налоговая ставка снижается по мере роста дохода или богатства — например, за счёт фиксированных подушных налогов, потолков взносов или высоких сборов на товары первой необходимости, возлагая основную нагрузку на малообеспеченных граждан.",
             "state_enterprise_revenue": "Модель государственных финансов, при которой прибыль, дивиденды и ресурсная рента государственных предприятий служат основным источником финансирования общественных нужд и социальных расходов при сохранении наёмного труда и вспомогательного налогообложения.",
             "postmodernism": "Скептическое мировоззрение, которое ставит под сомнение «великие нарративы», объективную истину и традиционный авторитет, подчеркивая роль языка, власти и индивидуальной перспективы.",
@@ -2431,7 +2454,14 @@ const TRANSLATIONS = {
             "Libre Socialism": "Антикапиталистическая философия цифрового общего достояния, вдохновлённая движением свободного ПО и одноранговым совместным производством. Она стремится распространить открытую некоммерческую кооперацию на материальное производство, упраздняя ренту интеллектуальной собственности и монополии платформ.",
             "Participatory Socialism": "Основанное на партисипативной экономике («Парекон») Майкла Альберта и Робина Ханела и «Парполитии» Стивена Шалома течение, отвергающее как рыночную конкуренцию, так и централизованную бюрократию. Производство и распределение согласуются итеративно советами работников и потребителей с использованием сбалансированных трудовых комплексов.",
             "Platformism": "Сформулированное в 1926 году Нестором Махно и Петром Аршиновым («Дело Труда») и развитое латиноамериканским эспесифизмом течение, критикующее рыхлый анархизм синтеза. Оно выступает за сплочённые федерации анархистов на основе теоретического и тактического единства и коллективной ответственности в массовой классовой борьбе.",
-            "Biocosmism": "Вдохновлённое раннесоветским анархо-биокосмизмом (Александр Святогор), Николаем Фёдоровым и Александром Богдановым течение, соединяющее социальную революцию с научной победой над смертью и освоением космоса. Его лозунги — иммортализм и интерпланетаризм — рассматривают старение и дефицит как преодолимые материальные пределы."
+            "Biocosmism": "Вдохновлённое раннесоветским анархо-биокосмизмом (Александр Святогор), Николаем Фёдоровым и Александром Богдановым течение, соединяющее социальную революцию с научной победой над смертью и освоением космоса. Его лозунги — иммортализм и интерпланетаризм — рассматривают старение и дефицит как преодолимые материальные пределы.",
+            "cyber_council_planning": "Кибер-советское планирование — это безгосударственная нерыночная экономическая модель, в которой федеративные рабочие и общинные советы в реальном времени координируют межотраслевые балансы, экологические лимиты и общественно необходимое рабочее время через открытые одноранговые цифровые сети без рынка и центрального Госплана.",
+            "autonomous_commoning": "Производство и социальное воспроизводство организуются вне рынка наёмного труда и госпланирования через открытое общее пользование автоматизированной техникой, инфраструктурой и Всеобщим Интеллектом, отделяя средства к жизни от принудительных рабочих часов.",
+            "municipal_socialism": "Земля, мастерские, коммунальные службы и производственные предприятия муниципализируются под прямым демократическим управлением гражданских ассамблей районов и городов вместо частных фирм, центральных министерств или конкурирующих кооперативов.",
+            "communal_planning": "Автономные местные коммуны и самоуправляемые ассоциации производителей горизонтально координируют ресурсы, общие мощности и общественные нужды через добровольные федеративные договоры без денег, рыночных цен, трудовых квитанций и государственных министерств.",
+            "command_planning": "Центральные государственные плановые министерства руководят национализированной тяжёлой промышленностью, инвестициями и распределением ресурсов через обязательные многолетние физические задания выпуска, административные квоты и фонды снабжения.",
+            "free_access": "Блага, жильё, забота и созданное изобилие свободно берутся из открытых общинных складов и общих учреждений по индивидуальным и коллективным потребностям без денег, налогов, пайковых книжек и учёта рабочего времени.",
+            "state_rationing": "Предметы первой необходимости, продовольствие, жильё и социальное обеспечение распределяются гражданам напрямую центральными государственными министерствами через административные нормы пайков, субсидируемые квоты и официальные карточки снабжения."
         },
         "ideologyGroups": {
             "Third Position": "Третий путь",
@@ -2821,7 +2851,6 @@ const TRANSLATIONS = {
             "guild_socialism": "Gildensozialismus",
             "syndicalism": "Syndikalismus",
             "market_socialism": "Marktsozialismus",
-            "free_socialism": "Freier Sozialismus",
             "communization": "Kommunisierung",
             "utopian_socialism": "Utopischer Sozialismus",
             "mutual_distributism": "Mutualistischer Distributismus",
@@ -2839,7 +2868,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Einheitssteuer (Flat Tax)",
             "Progressive_Taxation": "Progressive Besteuerung",
             "Confiscatory_Taxation": "Konfiskatorische Besteuerung",
-            "collective_distribution": "Kollektive Verteilung",
             "postmodernism": "Postmodernismus",
             "civil_liberalism": "Bürgerlicher Liberalismus",
             "progressivism": "Progressivismus",
@@ -2982,7 +3010,14 @@ const TRANSLATIONS = {
             "digital_commons": "Digitale Allmende",
             "cosmism": "Kosmismus",
             "restorative_justice": "Restaurative Justiz",
-            "non_territorial_autonomy": "Nicht-territoriale Autonomie"
+            "non_territorial_autonomy": "Nicht-territoriale Autonomie",
+            "cyber_council_planning": "Kybernetische Räteplanung",
+            "autonomous_commoning": "Autonomes Commoning",
+            "municipal_socialism": "Kommunaler Sozialismus",
+            "communal_planning": "Kommunale Föderation",
+            "command_planning": "Befehlsplanung",
+            "free_access": "Freier Zugang",
+            "state_rationing": "Staatliche Rationierung"
         },
         "ideologyGroups": {
             "Third Position": "Dritte Position",
@@ -3550,7 +3585,6 @@ const TRANSLATIONS = {
             "social_distributism": "Eine Variante des Distributismus, die soziale Gerechtigkeit und Gemeinwohl betont und staatliche Mechanismen zur breiten Eigentumsstreuung nutzt.",
             "distributism": "Eine Wirtschaftsideologie, wonach die produktiven Vermögenswerte der Welt breit unter den Bürgern gestreut sein sollten, statt beim Staat oder wenigen Konzernen konzentriert zu sein.",
             "state_socialism": "Ein Wirtschaftssystem, in dem der Staat die Produktionsmittel besitzt und die Wirtschaft zentral plant, um Privatprofit durch bedarfsorientierte Verteilung zu ersetzen.",
-            "free_socialism": "Eine staatenlose, antiautoritäre Philosophie für Arbeitergenossenschaften, dezentrale Planung, freiwillige Vereinigungen und direkte Demokratie ohne Privateigentum oder Staatskontrolle.",
             "communization": "Eine Theorie, die die sofortige Abschaffung von Staat, Geld und sozialen Klassen im Zuge einer Revolution fordert, statt einer Übergangsperiode.",
             "utopian_socialism": "Eine frühsozialistische Strömung auf moralischer Grundlage, die ideale, selbstversorgende Gemeinschaften durch friedliche Überzeugung und freiwillige Kooperation aufbauen will.",
             "agrarian_socialism": "Eine Bewegung für die Umverteilung von Land an die Bauernschaft und kollektive Landwirtschaft, die das ländliche Leben und den Bauern als revolutionäres Subjekt betont.",
@@ -3570,7 +3604,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Ein Steuersystem mit einem konstanten Grenzsteuersatz auf Einkommen, bei dem jeder unabhängig von der Einkommenshöhe denselben Prozentsatz zahlt.",
             "Progressive_Taxation": "Ein Steuersystem, bei dem der Steuersatz mit steigendem zu versteuerndem Einkommen zunimmt und höhere Einkommen stärker belastet.",
             "Confiscatory_Taxation": "Ein extrem hoher Steuersatz von nahezu 100 % oberhalb einer bestimmten Einkommens- oder Vermögensgrenze zur Umverteilung von Reichtum.",
-            "collective_distribution": "Ein Wirtschaftsprinzip, bei dem Güter und Dienstleistungen nach Bedürfnissen oder Beiträgen der Gemeinschaft zugeteilt werden und gemeinsamer Zugang Vorrang vor Privateigentum hat.",
             "regressive_taxation": "Ein Steuersystem, bei dem der effektive Steuersatz mit steigendem Einkommen oder Vermögen sinkt – etwa durch pauschale Kopfsteuern, Beitragsbemessungsgrenzen oder hohe Abgaben auf Grundgüter –, wodurch Geringverdiener überproportional belastet werden.",
             "state_enterprise_revenue": "Ein Finanzierungsmodell, bei dem Gewinne, Dividenden und Ressourcenrenten staatseigener Unternehmen als Haupteinnahmequelle für öffentliche Aufgaben und Sozialausgaben dienen, während Lohnarbeit und ergänzende Steuern weiterhin bestehen.",
             "postmodernism": "Eine skeptische Weltanschauung, die „große Erzählungen“, objektive Wahrheit und traditionelle Autorität hinterfragt und die Rolle von Sprache, Macht und individueller Perspektive betont.",
@@ -3748,7 +3781,14 @@ const TRANSLATIONS = {
             "Libre Socialism": "Eine antikapitalistische Philosophie der digitalen Allmende, inspiriert von Freier Software und kollaborativer Peer-Produktion. Sie überträgt die offene, eigentumsfreie Kooperation freier Wissensgüter auf die materielle Produktion und schafft geistige Eigentumsrenten sowie Plattformmonopole ab.",
             "Participatory Socialism": "Verwurzelt in Michael Alberts und Robin Hahnels Partizipatorischer Ökonomie (‚Parecon‘) sowie Stephen Shaloms ‚Parpolity‘, lehnt er sowohl Marktwettbewerb als auch zentrale Planbürokratie ab. Produktion und Verteilung werden iterativ von verschachtelten Arbeiter- und Konsumentenräten mit ausgewogenen Tätigkeitskomplexen ausgehandelt.",
             "Platformism": "1926 von Nestor Machno und Pjotr Arschinow (Dielo Truda) formuliert und im lateinamerikanischen Especifismo weitergeführt, kritisiert er den lockeren Synthese-Anarchismus. Er fordert organisatorisch geeinte anarchistische Föderationen mit theoretischer und taktischer Einheit sowie kollektiver Verantwortung in den Massenkämpfen.",
-            "Biocosmism": "Inspiriert vom frühsowjetischen Anarcho-Biokosmismus (Alexander Swjatogor) sowie Nikolai Fjodorow und Alexander Bogdanow, verschmilzt er soziale Revolution mit der wissenschaftlichen Überwindung des Todes und der Raumfahrt. Seine Losungen – Immortalismus und Interplanetarismus – begreifen Altern und Mangel als kollektiv aufzuhebende Schranken."
+            "Biocosmism": "Inspiriert vom frühsowjetischen Anarcho-Biokosmismus (Alexander Swjatogor) sowie Nikolai Fjodorow und Alexander Bogdanow, verschmilzt er soziale Revolution mit der wissenschaftlichen Überwindung des Todes und der Raumfahrt. Seine Losungen – Immortalismus und Interplanetarismus – begreifen Altern und Mangel als kollektiv aufzuhebende Schranken.",
+            "cyber_council_planning": "Kybernetische Räteplanung ist ein staaten- und marktfreies Wirtschaftsmodell, in dem föderierte Arbeiter- und Gemeinderäte Input-Output-Bilanzen, ökologische Grenzen und gesellschaftlich notwendige Arbeitszeit in Echtzeit über offene Peer-to-Peer-Netze ohne zentrale Planungsministerien koordinieren.",
+            "autonomous_commoning": "Produktion und soziale Reproduktion werden jenseits von Lohnarbeitsmärkten und Staatsplanung durch offenes Commoning automatisierter Maschinen, geteilter Infrastruktur und des General Intellect organisiert, wodurch der Lebensunterhalt von Zwangsarbeitszeit entkoppelt wird.",
+            "municipal_socialism": "Boden, Werkstätten, Versorgungsbetriebe und Produktionsstätten werden unter die direkte demokratische Verwaltung von Nachbarschafts- und Stadtbürgerversammlungen gestellt statt unter Privatfirmen, Zentralministerien oder konkurrierende Genossenschaften.",
+            "communal_planning": "Autonome lokale Kommunen und selbstverwaltete Produzentenvereinigungen koordinieren Ressourcen, gemeinsame Einrichtungen und soziale Bedürfnisse horizontal durch freiwillige Föderationspakte ohne Geld, Marktpreise, Arbeitsgutscheine oder Staatsministerien.",
+            "command_planning": "Zentrale staatliche Planungsministerien lenken die verstaatlichte Schwerindustrie, Investitionen und Ressourcenzuteilung durch verbindliche mehrjährige Produktionsziele, administrative Quoten und Pflichtlieferpläne.",
+            "free_access": "Güter, Wohnraum, Fürsorge und geschaffener Überfluss werden frei nach individuellem und kollektivem Bedürfnis aus offenen kommunalen Lagerhäusern entnommen — ohne Geld, Steuern, Lebensmittelkarten oder Arbeitszeitabrechnung.",
+            "state_rationing": "Grundnahrungsmittel, Haushaltsgüter, Wohnraum und Sozialleistungen werden den Bürgern direkt durch zentrale staatliche Verteilungsministerien über administrative Rationspläne, subventionierte Quoten und offizielle Bezugskarten zugeteilt."
         }
     },
     "es": {
@@ -3838,7 +3878,6 @@ const TRANSLATIONS = {
             "guild_socialism": "Socialismo gremial",
             "syndicalism": "Sindicalismo",
             "market_socialism": "Socialismo de mercado",
-            "free_socialism": "Socialismo libre",
             "communization": "Comunización",
             "utopian_socialism": "Socialismo utópico",
             "mutual_distributism": "Distributismo mutualista",
@@ -3856,7 +3895,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Impuesto plano",
             "Progressive_Taxation": "Impuesto progresivo",
             "Confiscatory_Taxation": "Impuesto confiscatorio",
-            "collective_distribution": "Distribución colectiva",
             "postmodernism": "Posmodernismo",
             "civil_liberalism": "Liberalismo civil",
             "progressivism": "Progresismo",
@@ -3999,7 +4037,14 @@ const TRANSLATIONS = {
             "digital_commons": "Comunes Digitales",
             "cosmism": "Cosmismo",
             "restorative_justice": "Justicia Restaurativa",
-            "non_territorial_autonomy": "Autonomía No Territorial"
+            "non_territorial_autonomy": "Autonomía No Territorial",
+            "cyber_council_planning": "Planificación Ciberconsejista",
+            "autonomous_commoning": "Procomún Autónomo",
+            "municipal_socialism": "Socialismo Municipal",
+            "communal_planning": "Federación Comunal",
+            "command_planning": "Planificación Imperativa",
+            "free_access": "Libre Acceso",
+            "state_rationing": "Racionamiento Estatal"
         },
         "descriptions": {
             "National Syndicalism": "Una síntesis de sindicalismo revolucionario y nacionalismo integral. Aboga por un Estado organizado en corporaciones industriales dirigidas por los trabajadores, reemplazando la democracia liberal y la lucha de clases por la unidad nacional y el trabajo productivo.",
@@ -4267,7 +4312,6 @@ const TRANSLATIONS = {
             "social_distributism": "Una variante del distributismo que enfatiza la justicia social y el bien común, utilizando a menudo mecanismos estatales para asegurar que la propiedad esté ampliamente distribuida.",
             "distributism": "Una ideología económica que sostiene que los activos productivos del mundo deben estar ampliamente distribuidos en lugar de concentrados en manos del Estado o de unos pocos individuos.",
             "state_socialism": "Un sistema económico donde el Estado posee los medios de producción y gestiona la economía centralmente. Busca eliminar el lucro privado en favor de la distribución y el desarrollo industrial dirigidos por el Estado.",
-            "free_socialism": "Una filosofía sin Estado y antiautoritaria que aboga por cooperativas propiedad de los trabajadores y planificación descentralizada. Rechaza tanto la propiedad privada como el control estatal, favoreciendo asociaciones voluntarias y democracia directa.",
             "communization": "Una teoría que sugiere la abolición inmediata del Estado, el dinero y las clases sociales durante una revolución. En lugar de un período de transición, concibe el acto de la revolución como la creación directa del comunismo.",
             "utopian_socialism": "Una escuela socialista temprana basada en fundamentos morales o visionarios en lugar de la lucha de clases. Concibe comunidades ideales y autosuficientes establecidas mediante la persuasión pacífica y la cooperación voluntaria en lugar de la revolución.",
             "agrarian_socialism": "Un movimiento centrado en la redistribución de la tierra al campesinado y la agricultura colectiva. Enfatiza la vida comunal rural y considera al agricultor, más que al trabajador urbano, como el protagonista revolucionario.",
@@ -4287,7 +4331,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Un sistema tributario con una tasa marginal constante, aplicada generalmente a ingresos personales o corporativos, donde todos pagan el mismo porcentaje independientemente de sus ganancias.",
             "Progressive_Taxation": "Un sistema tributario donde la tasa impositiva aumenta a medida que crece la base imponible, desplazando la carga hacia quienes tienen mayores ingresos.",
             "Confiscatory_Taxation": "Una tasa impositiva extremadamente alta, a menudo cercana al 100 % por encima de cierto umbral de ingresos, destinada a redistribuir la riqueza o limitar la desigualdad extrema.",
-            "collective_distribution": "Un principio económico donde los bienes y servicios se asignan según las necesidades o contribuciones de la comunidad. Prioriza el acceso compartido sobre la propiedad individual para asegurar una gestión equitativa de los recursos.",
             "regressive_taxation": "Un sistema tributario en el que la tasa impositiva efectiva disminuye a medida que aumentan los ingresos o la riqueza —como impuestos per cápita uniformes, topes en cotizaciones salariales o fuertes gravámenes sobre necesidades básicas—, imponiendo una carga proporcionalmente mayor a quienes tienen menores ingresos.",
             "state_enterprise_revenue": "Un modelo de finanzas públicas en el que los beneficios, dividendos y rentas de recursos de empresas estatales sirven como fuente principal de ingresos para las necesidades públicas y el gasto social, operando junto con el trabajo asalariado y impuestos complementarios.",
             "postmodernism": "Una cosmovisión escéptica que cuestiona los \"grandes relatos\", la verdad objetiva y la autoridad tradicional, enfatizando el papel del lenguaje, el poder y la perspectiva individual.",
@@ -4465,7 +4508,14 @@ const TRANSLATIONS = {
             "Libre Socialism": "Una filosofía anticapitalista de los bienes comunes digitales inspirada en el movimiento del software libre y la producción colaborativa entre pares. Busca extender la cooperación abierta y sin propiedad exclusiva del conocimiento libre a la producción material, aboliendo las rentas de propiedad intelectual y los monopolios de plataformas.",
             "Participatory Socialism": "Basado en la Economía Participativa ('Parecon') de Michael Albert y Robin Hahnel junto con la 'Parpolity' de Stephen Shalom, rechaza tanto la competencia de mercado como la planificación burocrática central. La producción y la asignación se negocian iterativamente en consejos anidados de trabajadores y consumidores con complejos laborales equilibrados.",
             "Platformism": "Formulado en 1926 por exiliados ucranianos y rusos en torno a Néstor Majnó y Piotr Arshínov (Dielo Truda) y retomado por el especifismo latinoamericano, critica el anarquismo de síntesis informal. Propugna federaciones anarquistas cohesionadas por unidad teórica, unidad táctica y responsabilidad colectiva dentro de las luchas obreras de masas.",
-            "Biocosmism": "Inspirado en el anarco-biocosmismo soviético temprano (Aleksandr Sviatogor) junto con Nikolái Fiódorov y Aleksandr Bogdánov, fusiona la revolución social con la conquista científica de la muerte y el espacio. Sus lemas —inmortalismo e interplanetarismo— tratan el envejecimiento y la escasez como límites materiales a superar colectivamente."
+            "Biocosmism": "Inspirado en el anarco-biocosmismo soviético temprano (Aleksandr Sviatogor) junto con Nikolái Fiódorov y Aleksandr Bogdánov, fusiona la revolución social con la conquista científica de la muerte y el espacio. Sus lemas —inmortalismo e interplanetarismo— tratan el envejecimiento y la escasez como límites materiales a superar colectivamente.",
+            "cyber_council_planning": "La Planificación Ciberconsejista es un modelo económico sin Estado ni mercado en el que consejos federados de trabajadores y comunidades coordinan en tiempo real balances de insumos-productos, límites ecológicos y tiempo de trabajo socialmente necesario mediante redes digitales abiertas entre pares, sin ministerios centrales.",
+            "autonomous_commoning": "La producción y la reproducción social se organizan fuera del trabajo asalariado y de la planificación estatal mediante el procomún abierto de maquinaria automatizada, infraestructura compartida y el Intelecto General, desvinculando el sustento de las horas de trabajo obligatorio.",
+            "municipal_socialism": "La tierra, los talleres, los servicios públicos y las empresas productivas se municipalizan bajo la gestión democrática directa de asambleas ciudadanas vecinales y locales en lugar de empresas privadas, ministerios centrales o cooperativas en competencia.",
+            "communal_planning": "Las comunas locales autónomas y las asociaciones autogestionadas de productores coordinan horizontalmente insumos, instalaciones compartidas y necesidades sociales mediante pactos federales voluntarios sin moneda, precios de mercado, bonos de trabajo ni ministerios estatales.",
+            "command_planning": "Los ministerios estatales centrales de planificación dirigen la industria pesada nacionalizada, la inversión y la asignación de recursos mediante metas plurianuales obligatorias de producción física, cuotas administrativas y planes de suministro.",
+            "free_access": "Los bienes, la vivienda, los cuidados y la abundancia productiva se toman libremente de almacenes comunales abiertos e instalaciones compartidas según la necesidad individual y colectiva, sin dinero, impuestos, cartillas de racionamiento ni contabilidad laboral.",
+            "state_rationing": "Los bienes esenciales del hogar, alimentos básicos, vivienda y provisiones sociales son asignados directamente a los ciudadanos por ministerios estatales centrales mediante tablas administrativas de racionamiento, cuotas subsidiadas y libretas oficiales."
         },
         "ideologyGroups": {
             "Third Position": "Tercera posición",
@@ -4852,7 +4902,6 @@ const TRANSLATIONS = {
             "guild_socialism": "Kiltasosialismi",
             "syndicalism": "Syndikalismi",
             "market_socialism": "Markkinasosialismi",
-            "free_socialism": "Vapaa sosialismi",
             "communization": "Kommunisaatio",
             "utopian_socialism": "Utopistinen sosialismi",
             "mutual_distributism": "Mutualistinen distributismi",
@@ -4870,7 +4919,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Tasaverotus",
             "Progressive_Taxation": "Progressiivinen verotus",
             "Confiscatory_Taxation": "Konfiskatorinen verotus",
-            "collective_distribution": "Kollektiivinen jakelu",
             "postmodernism": "Postmodernismi",
             "civil_liberalism": "Kansalaisliberalismi",
             "progressivism": "Progressivismi",
@@ -5013,7 +5061,14 @@ const TRANSLATIONS = {
             "digital_commons": "Digitaaliset yhteisvarannot",
             "cosmism": "Kosmismi",
             "restorative_justice": "Restoratiivinen oikeus",
-            "non_territorial_autonomy": "Alueeton autonomia"
+            "non_territorial_autonomy": "Alueeton autonomia",
+            "cyber_council_planning": "Kyberneuvostosuunnittelu",
+            "autonomous_commoning": "Autonominen yhteisvauraus",
+            "municipal_socialism": "Kunnallinen sosialismi",
+            "communal_planning": "Kommuuniliitto",
+            "command_planning": "Komentosuunnittelu",
+            "free_access": "Vapaa saatavuus",
+            "state_rationing": "Valtiollinen säännöstely"
         },
         "ideologyGroups": {
             "Third Position": "Kolmas positio",
@@ -5581,7 +5636,6 @@ const TRANSLATIONS = {
             "social_distributism": "Distributismin muunnelma, joka korostaa sosiaalista oikeudenmukaisuutta ja yhteistä hyvää käyttäen usein valtion mekanismeja omaisuuden laajan jakautumisen varmistamiseksi.",
             "distributism": "Talousideologia, jonka mukaan maailman tuotantovälineiden tulisi olla laajasti omistettuja sen sijaan, että ne olisivat keskittyneet valtion tai harvojen yksilöiden käsiin.",
             "state_socialism": "Talousjärjestelmä, jossa valtio omistaa tuotantovälineet ja johtaa taloutta keskitetysti. Sen tavoitteena on poistaa yksityinen voitto valtiojohtoisen jakelun ja teollisen kehityksen hyväksi.",
-            "free_socialism": "Valtioton, antiautoritaarinen filosofia, joka kannattaa työläisten omistamia osuuskuntia ja hajautettua suunnittelua. Se hylkää sekä yksityisomaisuuden että valtion kontrollin suosien vapaaehtoisia yhteenliittymiä ja suoraa demokratiaa.",
             "communization": "Teoria, joka ehdottaa valtion, rahan ja yhteiskuntaluokkien välitöntä lakkauttamista vallankumouksen aikana. Siirtymäkauden sijaan se näkee itse vallankumouksen tekona, joka luo kommunismin suoraan.",
             "utopian_socialism": "Varhainen sosialistinen koulukunta, joka perustui moraalisiin tai visionäärisiin perusteisiin luokkataistelun sijaan. Se visioi ihanteellisia, omavaraisia yhteisöjä, jotka perustetaan rauhanomaisen suostuttelun ja vapaaehtoisen yhteistyön eikä vallankumouksen kautta.",
             "agrarian_socialism": "Liike, joka keskittyy maan jakamiseen talonpoikaistolle ja kollektiiviseen viljelyyn. Se korostaa maaseudun yhteisöllistä elämää ja näkee viljelijän kaupunkityöläisen sijaan vallankumouksen johtajana.",
@@ -5601,7 +5655,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Verojärjestelmä, jossa on vakioitu marginaaliveroprosentti ja jota sovelletaan yleensä henkilö- tai yritysverotukseen niin, että jokainen maksaa saman prosenttiosuuden tuloistaan riippumatta.",
             "Progressive_Taxation": "Verojärjestelmä, jossa veroprosentti nousee verotettavan määrän kasvaessa siirtäen verotaakkaa suurituloisemmille.",
             "Confiscatory_Taxation": "Äärimmäisen korkea, usein lähes 100 prosentin veroaste tietyn tulorajan ylittäviltä tuloilta, jonka tarkoituksena on jakaa vaurautta uudelleen tai rajoittaa äärimmäistä eriarvoisuutta.",
-            "collective_distribution": "Talousperiaate, jossa hyödykkeet ja palvelut jaetaan yhteisön tarpeiden tai panosten perusteella. Se asettaa yhteisen saatavuuden yksityisomistuksen edelle oikeudenmukaisen resurssienhallinnan varmistamiseksi.",
             "regressive_taxation": "Verojärjestelmä, jossa efektiivinen veroaste laskee tulojen tai varallisuuden kasvaessa — kuten yhtenäiset henkiverot, palkanmaksujen verokatot tai välttämättömyyshyödykkeiden raskaat verot — asettaen suhteellisesti suuremman taakan pienituloisille.",
             "state_enterprise_revenue": "Julkisen talouden malli, jossa valtionyhtiöiden voitot, osingot ja luonnonvaratulot toimivat julkisten tarpeiden ja sosiaalimenojen ensisijaisena tulonlähteenä palkkatyön ja täydentävän verotuksen rinnalla.",
             "postmodernism": "Skeptinen maailmankuva, joka kyseenalaistaa \"suuret kertomukset\", objektiivisen totuuden ja perinteisen auktoriteetin korostaen kielen, vallan ja yksilöllisen näkökulman roolia.",
@@ -5779,7 +5832,14 @@ const TRANSLATIONS = {
             "Libre Socialism": "Vapaa sosialismi (Libre) perustaa yhteiskunnan vertaistuotantoon, vapaaseen tietoon, lahjatalouteen ja avoimiin digitaalisiin yhteisvarantoihin ilman tekijänoikeus- tai valtiomonopoleja.",
             "Participatory Socialism": "Osallistava sosialismi (Albertin ja Hahnelin Parecon) korvaa markkinat ja keskusjohtoisen suunnittelun työläis- ja kuluttajaneuvostojen demokraattisella, vaivannäköön perustuvalla neuvottelusuunnittelulla.",
             "Platformism": "Platformismi (Nestor Mahno ja Pjotr Aršinov) on anarkokommunistinen suuntaus, joka korostaa teoreettista ja taktista yhtenäisyyttä, kollektiivista vastuuta ja liittoutuneita neuvostoja.",
-            "Biocosmism": "Biokosmismi (Aleksandr Svjatogor) yhdistää anarkistisen ja kommunistisen yhteiskuntavallankumouksen kosmistiseen tavoitteeseen saavuttaa kuolemattomuus ja vapaa elämä maailmankaikkeudessa."
+            "Biocosmism": "Biokosmismi (Aleksandr Svjatogor) yhdistää anarkistisen ja kommunistisen yhteiskuntavallankumouksen kosmistiseen tavoitteeseen saavuttaa kuolemattomuus ja vapaa elämä maailmankaikkeudessa.",
+            "cyber_council_planning": "Kyberneuvostosuunnittelu on valtioton ja markkinaton talousmalli, jossa liittoutuneet työläis- ja yhteisöneuvostot koordinoivat panos-tuotos-taseita, ekologisia rajoja ja yhteiskunnallisesti välttämätöntä työaikaa reaaliajassa avoimissa vertaisverkoissa ilman keskusjohtoisia suunnitteluministeriöitä.",
+            "autonomous_commoning": "Tuotanto ja sosiaalinen uusintaminen järjestetään palkkatyömarkkinoiden ja valtionsuunnittelun ulkopuolella automatisoitujen koneiden, yhteisen infrastruktuurin ja yleisen älyn avoimena yhteisvaurautena, irrottaen toimeentulon pakollisesta työajasta.",
+            "municipal_socialism": "Maa, työpajat, peruspalvelut ja tuotantolaitokset kunnallistetaan naapurustojen ja kaupunkien suorien kansalaiskokousten demokraattiseen hallintaan yksityisyritysten, keskusministeriöiden tai kilpailevien osuuskuntien sijaan.",
+            "communal_planning": "Autonomiset paikalliskommuunit ja itsehallinnolliset tuottajayhdistykset koordinoivat panoksia, yhteisiä tiloja ja sosiaalisia tarpeita horisontaalisesti vapaaehtoisilla liittosopimuksilla ilman rahaa, markkinahintoja, työaikaseteleitä tai valtion ministeriöitä.",
+            "command_planning": "Valtion keskitetyt suunnitteluministeriöt ohjaavat kansallistettua raskasta teollisuutta, investointeja ja resurssien jakoa sitovilla monivuotisilla tuotantotavoitteilla, hallinnollisilla kiintiöillä ja pakollisilla toimitusaikatauluilla.",
+            "free_access": "Hyödykkeet, asuminen, hoiva ja tuotannollinen runsaus otetaan vapaasti avoimista yhteisövarastoista yksilöllisen ja yhteisen tarpeen mukaan ilman rahaa, verotusta, säännöstelykortteja tai työajan kirjanpitoa.",
+            "state_rationing": "Välttämättömät kulutustavarat, peruselintarvikkeet, asunnot ja sosiaalinen huolto jaetaan kansalaisille suoraan valtion keskusjakeluministeriöiden hallinnollisilla säännöstelykiintiöillä ja virallisilla jakelukorteilla."
         }
     },
     "sq": {
@@ -5866,7 +5926,6 @@ const TRANSLATIONS = {
             "guild_socialism": "Socializmi esnafor",
             "syndicalism": "Sindikalizmi",
             "market_socialism": "Socializmi i tregut",
-            "free_socialism": "Socializmi i lirë",
             "communization": "Komunizimi",
             "utopian_socialism": "Socializmi utopik",
             "mutual_distributism": "Distributizmi mutual",
@@ -5884,7 +5943,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Taksa e sheshtë",
             "Progressive_Taxation": "Taksimi progresiv",
             "Confiscatory_Taxation": "Taksimi konfiskues",
-            "collective_distribution": "Shpërndarja kolektive",
             "postmodernism": "Postmodernizmi",
             "civil_liberalism": "Liberalizmi qytetar",
             "progressivism": "Progresivizmi",
@@ -6027,7 +6085,14 @@ const TRANSLATIONS = {
             "digital_commons": "Të mirat e përbashkëta digjitale",
             "cosmism": "Kozmizmi",
             "restorative_justice": "Drejtësia restauruese",
-            "non_territorial_autonomy": "Autonomia joterritoriale"
+            "non_territorial_autonomy": "Autonomia joterritoriale",
+            "cyber_council_planning": "Planifikimi Kiber-Këshillor",
+            "autonomous_commoning": "Përbashkimi Autonom",
+            "municipal_socialism": "Socializmi Bashkiak",
+            "communal_planning": "Federata Komunale",
+            "command_planning": "Planifikimi Komandues",
+            "free_access": "Qasje e Lirë",
+            "state_rationing": "Racionimi Shtetëror"
         },
         "ideologyGroups": {
             "Third Position": "Pozicioni i tretë",
@@ -6620,7 +6685,6 @@ const TRANSLATIONS = {
             "social_distributism": "Një variant i distributizmit që thekson drejtësinë sociale dhe të mirën e përbashkët, duke përdorur shpesh mekanizma shtetërorë për të siguruar që prona të shpërndahet gjerësisht.",
             "distributism": "Një ideologji ekonomike që pohon se asetet prodhuese të botës duhet të jenë në pronësi të gjerë në vend që të përqendrohen në duart e shtetit ose të pak individëve.",
             "state_socialism": "Një sistem ekonomik ku shteti zotëron mjetet e prodhimit dhe e menaxhon ekonominë në mënyrë të centralizuar. Ai synon të eliminojë fitimin privat në favor të shpërndarjes së udhëhequr nga shteti dhe zhvillimit industrial.",
-            "free_socialism": "Një filozofi antiautoritare pa shtet që mbron kooperativat në pronësi të punëtorëve dhe planifikimin e decentralizuar. Ajo hedh poshtë si pronën private ashtu edhe kontrollin shtetëror, duke favorizuar shoqatat vullnetare dhe demokracinë e drejtpërdrejtë.",
             "communization": "Një teori që sugjeron shfuqizimin e menjëhershëm të shtetit, parasë dhe klasave shoqërore gjatë një revolucioni. Në vend të një periudhe tranzicioni, ajo e sheh vetë aktin e revolucionit si krijimin e drejtpërdrejtë të komunizmit.",
             "utopian_socialism": "Një shkollë e hershme socialiste e bazuar në arsye morale ose vizionare në vend të luftës së klasave. Ajo parashikon komunitete ideale, të vetëqëndrueshme të krijuara përmes bindjes paqësore dhe bashkëpunimit vullnetar në vend të revolucionit.",
             "agrarian_socialism": "Një lëvizje e përqendruar te rishpërndarja e tokës për fshatarësinë dhe bujqësia kolektive. Ajo thekson jetesën komunale rurale dhe e sheh bujkun, në vend të punëtorit urban, si udhëheqësin revolucionar.",
@@ -6640,7 +6704,6 @@ const TRANSLATIONS = {
             "flat_taxation": "Një sistem tatimor me një normë marxhinale konstante, i zbatuar zakonisht mbi të ardhurat personale ose të korporatave, ku të gjithë paguajnë të njëjtën përqindje pavarësisht nga fitimet.",
             "Progressive_Taxation": "Një sistem tatimor ku norma e taksës rritet ndërsa rritet shuma e tatueshme, duke e zhvendosur barrën drejt atyre me të ardhura më të larta.",
             "Confiscatory_Taxation": "Një normë tatimore jashtëzakonisht e lartë, shpesh pranë 100%, mbi një prag të caktuar të ardhurash, e synuar për të rishpërndarë pasurinë ose për të kufizuar pabarazinë ekstreme.",
-            "collective_distribution": "Një parim ekonomik ku mallrat dhe shërbimet ndahen bazuar në nevojat ose kontributet e komunitetit. Ai u jep përparësi aksesit të përbashkët ndaj pronësisë individuale për të siguruar menaxhim të drejtë të burimeve.",
             "regressive_taxation": "Një sistem tatimor në të cilin norma efektive e taksës ulet ndërsa rriten të ardhurat ose pasuria — si taksat uniforme për frymë, tavanet e pagave ose taksat e larta mbi nevojat bazë — duke vendosur një barrë proporcionalisht më të madhe mbi shtresat me të ardhura të ulëta.",
             "state_enterprise_revenue": "Një model i financave publike në të cilin fitimet, dividendët dhe qiratë e burimeve nga ndërmarrjet shtetërore shërbejnë si burim kryesor i të ardhurave për nevojat publike dhe shpenzimet sociale, duke vepruar krahas punës me mëditje dhe taksimit plotësues.",
             "postmodernism": "Një botëkuptim skeptik që vë në pikëpyetje «narrativat e mëdha», të vërtetën objektive dhe autoritetin tradicional, duke theksuar rolin e gjuhës, pushtetit dhe perspektivës individuale.",
@@ -6793,7 +6856,14 @@ const TRANSLATIONS = {
             "Libre Socialism": "Socializmi Libre ndërton një shoqëri të bazuar në prodhimin mes barabartëve, kulturën e lirë, ekonominë e dhuratës dhe të mirat e përbashkëta digjitale pa monopole pronësie.",
             "Participatory Socialism": "Socializmi Pjesëmarrës (Parecon i Albert dhe Hahnel) zëvendëson tregjet dhe planifikimin qendror me planifikim demokratik mes këshillave të punëtorëve dhe konsumatorëve sipas përpjekjes.",
             "Platformism": "Platformizmi (Nestor Mahno dhe Pjotr Arshinov) është rrymë anarko-komuniste që thekson unitetin teorik e taktik, përgjegjësinë kolektive dhe federalizmin e këshillave.",
-            "Biocosmism": "Biokozmizmi (Aleksandër Svjatogor) bashkon revolucionin shoqëror anarko-komunist me misionin shkencor kozmist të pavdekësisë dhe lirisë në gjithësi."
+            "Biocosmism": "Biokozmizmi (Aleksandër Svjatogor) bashkon revolucionin shoqëror anarko-komunist me misionin shkencor kozmist të pavdekësisë dhe lirisë në gjithësi.",
+            "cyber_council_planning": "Planifikimi Kiber-Këshillor është një model ekonomik pa shtet dhe pa treg, ku këshillat e federuara të punëtorëve dhe komuniteteve koordinojnë në kohë reale bilancet prodhuese, kufijtë ekologjikë dhe kohën e punës përmes rrjeteve të hapura digjitale mes barabartëve, pa ministri qendrore planifikimi.",
+            "autonomous_commoning": "Prodhimi dhe riprodhimi shoqëror organizohen jashtë tregut të punës me mëditje dhe planifikimit shtetëror përmes përbashkimit të hapur të makinerive të automatizuara, infrastrukturës dhe Intelektit të Përgjithshëm, duke e shkëputur jetesën nga orët e detyruara të punës.",
+            "municipal_socialism": "Toka, punishtet, shërbimet publike dhe ndërmarrjet prodhuese bashkiakëzohen nën drejtimin e drejtpërdrejtë demokratik të kuvendeve qytetare të lagjeve dhe qyteteve, në vend të firmave private, ministrive qendrore apo kooperativave konkurruese.",
+            "communal_planning": "Komunat lokale autonome dhe shoqatat vetëqeverisëse të prodhuesve koordinojnë horizontalisht burimet, mjediset e përbashkëta dhe nevojat shoqërore përmes pakteve federale vullnetare pa monedhë, çmime tregu, kuponë pune apo ministri shtetërore.",
+            "command_planning": "Ministritë qendrore shtetërore të planifikimit drejtojnë industrinë e rëndë të shtetëzuar, investimet dhe shpërndarjen e burimeve përmes objektivave detyruese shumëvjeçare të prodhimit fizik dhe kuotave administrative.",
+            "free_access": "Mallrat, strehimi, përkujdesja dhe bollëku prodhues merren lirisht nga depot e hapura komunale sipas nevojës individuale dhe kolektive pa para, taksa, triska racionimi apo llogaritje të kohës së punës.",
+            "state_rationing": "Mallrat bazë familjare, ushqimet kryesore, strehimi dhe furnizimi shoqëror u ndahen qytetarëve drejtpërdrejt nga ministritë qendrore shtetërore përmes kuotave administrative të racionimit dhe triskave zyrtare të furnizimit."
         }
     }
 };

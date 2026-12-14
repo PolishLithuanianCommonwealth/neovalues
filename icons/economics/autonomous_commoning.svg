@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1000" height="1000" viewBox="0 0 264.58333 264.58333" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <circle cx="132.29167" cy="132.29167" r="125.37917" fill="#1c0b2b" stroke="#ff2e7e" stroke-width="5.29167" />
+    <!-- Heavy factory cog broken wide open at bottom (refusal of wage-work) -->
+    <path d="M 85.04,209.20 L 81.56,207.12 L 71.93,216.23 L 62.52,207.22 L 71.19,197.20 L 68.96,193.81 L 68.96,193.81 L 67.08,190.22 L 54.11,192.95 L 50.79,180.35 L 63.43,176.34 L 63.30,172.28 L 63.30,172.28 L 63.57,168.24 L 51.08,163.79 L 54.84,151.31 L 67.71,154.49 L 69.71,150.97 L 69.71,150.97 L 72.06,147.66 L 63.74,137.35 L 73.46,128.67 L 82.77,138.11 L 86.32,136.15 L 94.65,153.23 L 92.88,154.19 L 91.21,155.32 L 89.64,156.59 L 88.20,158.00 L 86.90,159.53 L 85.74,161.18 L 84.73,162.93 L 83.89,164.76 L 83.23,166.66 L 82.73,168.61 L 82.42,170.60 L 82.30,172.62 L 82.35,174.63 L 82.59,176.63 L 83.02,178.60 L 83.62,180.52 L 84.39,182.38 L 85.34,184.17 L 86.44,185.85 L 87.69,187.43 L 89.08,188.89 L 90.60,190.22 L 92.23,191.40 L 93.96,192.42 Z" fill="#ff2e7e" />
+    <path d="M 178.26,136.15 L 181.82,138.11 L 191.13,128.67 L 200.85,137.35 L 192.53,147.66 L 194.87,150.97 L 194.87,150.97 L 196.88,154.49 L 209.75,151.31 L 213.50,163.79 L 201.01,168.24 L 201.29,172.28 L 201.29,172.28 L 201.16,176.34 L 213.79,180.35 L 210.47,192.95 L 197.50,190.22 L 195.62,193.81 L 195.62,193.81 L 193.39,197.20 L 202.07,207.22 L 192.65,216.23 L 183.02,207.12 L 179.54,209.20 L 170.62,192.42 L 172.35,191.40 L 173.99,190.22 L 175.50,188.89 L 176.90,187.43 L 178.15,185.85 L 179.25,184.17 L 180.19,182.38 L 180.96,180.52 L 181.57,178.60 L 181.99,176.63 L 182.23,174.63 L 182.29,172.62 L 182.16,170.60 L 181.85,168.61 L 181.36,166.66 L 180.69,164.76 L 179.85,162.93 L 178.85,161.18 L 177.69,159.53 L 176.38,158.00 L 174.94,156.59 L 173.38,155.32 L 171.70,154.19 L 169.94,153.23 Z" fill="#ff2e7e" />
+    <!-- Upward liberation chevrons rising from the cracked cog -->
+    <path d="M 117.29,186 L 132.29,171 L 147.29,186" fill="none" stroke="#ffd166" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 121.29,204 L 132.29,192 L 143.29,204" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- 3 Equal Interlocking Borromean Peer-Commons Rings -->
+    <circle cx="132.29" cy="70.95" r="28.0" fill="none" stroke="#1c0b2b" stroke-width="14.5" />
+    <circle cx="132.29" cy="70.95" r="28.0" fill="none" stroke="#ffd166" stroke-width="8.5" />
+    <circle cx="108.28" cy="109.17" r="28.0" fill="none" stroke="#1c0b2b" stroke-width="14.5" />
+    <circle cx="108.28" cy="109.17" r="28.0" fill="none" stroke="#ffd166" stroke-width="8.5" />
+    <circle cx="156.30" cy="109.17" r="28.0" fill="none" stroke="#1c0b2b" stroke-width="14.5" />
+    <circle cx="156.30" cy="109.17" r="28.0" fill="none" stroke="#ffd166" stroke-width="8.5" />
+    <!-- Cyclic Borromean over-weaves -->
+    <path d="M 122.72,97.26 A 28.00,28.00 0 0 1 104.40,73.39" fill="none" stroke="#1c0b2b" stroke-width="14.5" />
+    <path d="M 122.72,97.26 A 28.00,28.00 0 0 1 104.40,73.39" fill="none" stroke="#ffd166" stroke-width="8.5" />
+    <path d="M 131.22,93.11 A 28.00,28.00 0 0 1 132.53,123.17" fill="none" stroke="#1c0b2b" stroke-width="14.5" />
+    <path d="M 131.22,93.11 A 28.00,28.00 0 0 1 132.53,123.17" fill="none" stroke="#ffd166" stroke-width="8.5" />
+    <path d="M 129.99,99.59 A 28.00,28.00 0 0 1 153.86,81.28" fill="none" stroke="#1c0b2b" stroke-width="14.5" />
+    <path d="M 129.99,99.59 A 28.00,28.00 0 0 1 153.86,81.28" fill="none" stroke="#ffd166" stroke-width="8.5" />
+    <!-- Crisp dark halo + bright white 4-pt General-Intellect spark -->
+    <path d="M 132.29,83.00 L 135.83,92.96 L 145.79,96.50 L 135.83,100.04 L 132.29,110.00 L 128.76,100.04 L 118.79,96.50 L 128.76,92.96 Z" fill="#ffffff" stroke="#1c0b2b" stroke-width="5.5" stroke-linejoin="round" />
+    <path d="M 132.29,83.00 L 135.83,92.96 L 145.79,96.50 L 135.83,100.04 L 132.29,110.00 L 128.76,100.04 L 118.79,96.50 L 128.76,92.96 Z" fill="#ffffff" />
+  </g>
+</svg>

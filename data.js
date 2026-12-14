@@ -35,6 +35,10 @@ const categoryValues = {
         "countereconomics",
         "state_capitalism",
         "state_socialism",
+        "communal_planning",
+        "municipal_socialism",
+        "autonomous_commoning",
+        "command_planning",
         "dirigisme",
         "keynesianism",
         "third_way",
@@ -46,9 +50,9 @@ const categoryValues = {
         "guild_socialism",
         "syndicalism",
         "market_socialism",
-        "free_socialism",
         "gift_economy",
         "council_planning",
+        "cyber_council_planning",
         "communization",
         "utopian_socialism",
         "mutual_distributism",
@@ -77,7 +81,8 @@ const categoryValues = {
         "flat_taxation",
         "Progressive_Taxation",
         "Confiscatory_Taxation",
-        "collective_distribution",
+        "state_rationing",
+        "free_access",
         "labor_vouchers",
         "commons_stewardship",
         "regressive_taxation",
@@ -253,7 +258,6 @@ const subCategories = {
         ],
         "socialists": [
             "state_socialism",
-            "free_socialism",
             "communization",
             "utopian_socialism",
             "syndicalism",
@@ -261,7 +265,12 @@ const subCategories = {
             "parecon",
             "cybernetic_socialism",
             "gift_economy",
-            "council_planning"
+            "council_planning",
+            "cyber_council_planning",
+            "command_planning",
+            "autonomous_commoning",
+            "municipal_socialism",
+            "communal_planning"
         ],
         "market_left": [
             "agrarian_socialism",
@@ -309,12 +318,13 @@ const subCategories = {
         ],
         "redistributive_tax": [
             "Confiscatory_Taxation",
-            "collective_distribution",
             "labor_vouchers",
-            "commons_stewardship"
+            "commons_stewardship",
+            "free_access"
         ],
         "state_revenue": [
-            "state_enterprise_revenue"
+            "state_enterprise_revenue",
+            "state_rationing"
         ],
         "voluntary_tax": [
             "Voluntaryism"
@@ -946,7 +956,7 @@ const ideologies = {
             "state_socialism",
             "agrarian_socialism"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "state_rationing",
         "culture": [
             "reactionaryism",
             "traditionalist_conservatism"
@@ -973,7 +983,10 @@ const ideologies = {
             "distributism",
             "barter_trade"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": [
+            "free_access",
+            "commons_stewardship"
+        ],
         "culture": [
             "reactionaryism",
             "perennial_traditionalism"
@@ -1063,8 +1076,11 @@ const ideologies = {
         "territorial_organization": "centralism"
     },
     "National Collectivism": {
-        "economics": "state_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
+        "resource_management": "state_rationing",
         "culture": "reactionary_modernism",
         "authority": "ethical_statism",
         "nation": "ethnic_nationalism",
@@ -1081,7 +1097,7 @@ const ideologies = {
     },
     "Nazi-Maoism": {
         "economics": "agrarian_socialism",
-        "resource_management": "collective_distribution",
+        "resource_management": "state_rationing",
         "culture": "reactionary_modernism",
         "authority": [
             "autocracy",
@@ -2947,8 +2963,11 @@ const ideologies = {
         "foreign": "Non_Interventionism"
     },
     "National Bolshevism": {
-        "economics": "state_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
+        "resource_management": "state_rationing",
         "culture": [
             "perennial_traditionalism",
             "reactionary_modernism"
@@ -2964,7 +2983,7 @@ const ideologies = {
     "Democratic Socialism": {
         "economics": [
             "market_socialism",
-            "free_socialism",
+            "municipal_socialism",
             "state_socialism"
         ],
         "culture": "social_progressivism",
@@ -3024,7 +3043,7 @@ const ideologies = {
     "Utopian Communitarianism": {
         "economics": "utopian_socialism",
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "Voluntaryism"
         ],
         "culture": [
@@ -3046,7 +3065,7 @@ const ideologies = {
     "Syndicalist Republicanism": {
         "economics": "syndicalism",
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "Progressive_Taxation"
         ],
         "culture": "social_progressivism",
@@ -3070,8 +3089,11 @@ const ideologies = {
         ]
     },
     "Left-Eurasianism": {
-        "economics": "state_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "state_socialism",
+            "command_planning"
+        ],
+        "resource_management": "state_rationing",
         "culture": "alternative_modernism",
         "authority": "partocracy",
         "nation": "civilizationism",
@@ -3116,7 +3138,7 @@ const ideologies = {
         ],
         "resource_management": [
             "Confiscatory_Taxation",
-            "collective_distribution"
+            "state_rationing"
         ],
         "culture": [
             "conservatism",
@@ -3196,7 +3218,7 @@ const ideologies = {
     },
     "American Technocracy": {
         "economics": "state_socialism",
-        "resource_management": "collective_distribution",
+        "resource_management": "state_rationing",
         "culture": "progressivism",
         "authority": "technocracy",
         "nation": "civic_nationalism",
@@ -3229,7 +3251,7 @@ const ideologies = {
     },
     "Ujamaa": {
         "economics": "agrarian_socialism",
-        "resource_management": "collective_distribution",
+        "resource_management": "state_rationing",
         "culture": "progressive_conservatism",
         "authority": "partocracy",
         "nation": "pan_nationalism",
@@ -3269,7 +3291,7 @@ const ideologies = {
             "agrarian_socialism"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "state_enterprise_revenue"
         ],
         "culture": [
@@ -3791,7 +3813,7 @@ const ideologies = {
     },
     "Italian Left Communism": {
         "economics": "communization",
-        "resource_management": "collective_distribution",
+        "resource_management": "free_access",
         "culture": [
             "proletarian_culture",
             "progressivism",
@@ -3815,9 +3837,12 @@ const ideologies = {
         ]
     },
     "Juche": {
-        "economics": "state_socialism",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
         "resource_management": [
-            "collective_distribution",
+            "state_rationing",
             "state_enterprise_revenue"
         ],
         "culture": [
@@ -3834,10 +3859,11 @@ const ideologies = {
     "Mao Zedong Thought": {
         "economics": [
             "agrarian_socialism",
-            "state_socialism"
+            "state_socialism",
+            "command_planning"
         ],
         "resource_management": [
-            "collective_distribution",
+            "state_rationing",
             "state_enterprise_revenue"
         ],
         "culture": [
@@ -3856,8 +3882,11 @@ const ideologies = {
         "foreign": "Realpolitik"
     },
     "Marxism Leninism Maoism": {
-        "economics": "agrarian_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "agrarian_socialism",
+            "command_planning"
+        ],
+        "resource_management": "state_rationing",
         "culture": [
             "proletarian_culture",
             "social_progressivism",
@@ -3868,8 +3897,8 @@ const ideologies = {
             "partocracy"
         ],
         "nation": [
-            "pan_nationalism",
-            "Cosmopolitanism"
+            "Cosmopolitanism",
+            "multiculturalism"
         ],
         "foreign": [
             "proletarian_internationalism",
@@ -3881,7 +3910,8 @@ const ideologies = {
     "Trotskyism": {
         "economics": "state_socialism",
         "resource_management": [
-            "collective_distribution",
+            "free_access",
+            "state_rationing",
             "labor_vouchers",
             "state_enterprise_revenue"
         ],
@@ -3904,10 +3934,13 @@ const ideologies = {
         ]
     },
     "Marxism-Leninism": {
-        "economics": "state_socialism",
+        "economics": [
+            "state_socialism",
+            "command_planning"
+        ],
         "resource_management": [
             "state_enterprise_revenue",
-            "collective_distribution"
+            "state_rationing"
         ],
         "culture": [
             "social_progressivism",
@@ -3936,12 +3969,13 @@ const ideologies = {
     },
     "Stalinism": {
         "economics": [
+            "command_planning",
             "state_socialism",
             "state_capitalism"
         ],
         "resource_management": [
             "state_enterprise_revenue",
-            "collective_distribution"
+            "state_rationing"
         ],
         "culture": "conservatism",
         "authority": [
@@ -3961,7 +3995,7 @@ const ideologies = {
         "economics": "market_socialism",
         "resource_management": [
             "state_enterprise_revenue",
-            "collective_distribution"
+            "state_rationing"
         ],
         "culture": "social_progressivism",
         "authority": "partocracy",
@@ -4008,12 +4042,11 @@ const ideologies = {
     "Luxemburgism": {
         "economics": [
             "council_planning",
-            "state_socialism",
-            "free_socialism"
+            "state_socialism"
         ],
         "resource_management": [
             "labor_vouchers",
-            "collective_distribution"
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -4033,10 +4066,7 @@ const ideologies = {
             "civil_libertarianism",
             "restorative_justice"
         ],
-        "territorial_organization": [
-            "centralism",
-            "federalism"
-        ]
+        "territorial_organization": "centralism"
     },
     "Eurocommunism": {
         "economics": "market_socialism",
@@ -4057,9 +4087,12 @@ const ideologies = {
         ]
     },
     "Hoxhaism": {
-        "economics": "state_socialism",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
         "resource_management": [
-            "collective_distribution",
+            "state_rationing",
             "state_enterprise_revenue"
         ],
         "culture": "conservatism",
@@ -4072,11 +4105,12 @@ const ideologies = {
     "Castroism": {
         "economics": [
             "state_socialism",
-            "state_capitalism"
+            "state_capitalism",
+            "command_planning"
         ],
         "resource_management": [
             "state_enterprise_revenue",
-            "collective_distribution"
+            "state_rationing"
         ],
         "culture": "social_progressivism",
         "authority": [
@@ -4092,16 +4126,20 @@ const ideologies = {
     },
     "Guevarism": {
         "economics": [
-            "agrarian_socialism",
-            "state_socialism"
+            "command_planning",
+            "state_socialism",
+            "agrarian_socialism"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": [
+            "state_rationing",
+            "free_access"
+        ],
         "culture": [
             "social_progressivism",
             "revolutionary_progressivism"
         ],
         "authority": [
-            "autocracy",
+            "vanguardism",
             "partocracy"
         ],
         "nation": "Cosmopolitanism",
@@ -4113,8 +4151,8 @@ const ideologies = {
     "Cyber-Communism": {
         "economics": "cybernetic_socialism",
         "resource_management": [
-            "collective_distribution",
-            "labor_vouchers"
+            "labor_vouchers",
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -4124,7 +4162,7 @@ const ideologies = {
         ],
         "authority": [
             "technocracy",
-            "scientocracy"
+            "digital_democracy"
         ],
         "nation": "Cosmopolitanism",
         "foreign": [
@@ -4142,7 +4180,7 @@ const ideologies = {
         "economics": "syndicalism",
         "resource_management": [
             "labor_vouchers",
-            "collective_distribution"
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -4162,19 +4200,19 @@ const ideologies = {
         "technology": "industrialism"
     },
     "National Communism": {
-        "economics": "state_socialism",
+        "economics": [
+            "state_socialism",
+            "command_planning"
+        ],
         "resource_management": [
-            "collective_distribution",
+            "state_rationing",
             "state_enterprise_revenue"
         ],
         "culture": "social_progressivism",
         "authority": "partocracy",
         "nation": "cultural_nationalism",
         "foreign": "Realpolitik",
-        "technology": [
-            "ecomodernism",
-            "industrialism"
-        ],
+        "technology": "industrialism",
         "social_control": [
             "civic_paternalism",
             "disciplinarianism"
@@ -4185,10 +4223,11 @@ const ideologies = {
         "economics": [
             "state_socialism",
             "dirigisme",
-            "agrarian_socialism"
+            "agrarian_socialism",
+            "command_planning"
         ],
         "resource_management": [
-            "collective_distribution",
+            "state_rationing",
             "state_enterprise_revenue"
         ],
         "culture": "social_progressivism",
@@ -4203,8 +4242,7 @@ const ideologies = {
         "economics": "council_planning",
         "resource_management": [
             "labor_vouchers",
-            "collective_distribution",
-            "commons_stewardship"
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -4237,7 +4275,7 @@ const ideologies = {
             "council_planning"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "labor_vouchers"
         ],
         "culture": [
@@ -4269,7 +4307,7 @@ const ideologies = {
             "gift_economy"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "commons_stewardship"
         ],
         "culture": [
@@ -4303,7 +4341,7 @@ const ideologies = {
             "gift_economy"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "commons_stewardship"
         ],
         "culture": [
@@ -4333,10 +4371,10 @@ const ideologies = {
         "economics": [
             "communization",
             "council_planning",
-            "free_socialism"
+            "autonomous_commoning"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "labor_vouchers"
         ],
         "culture": [
@@ -4365,10 +4403,11 @@ const ideologies = {
     },
     "Autonomist Marxism": {
         "economics": [
-            "free_socialism",
-            "communization"
+            "autonomous_commoning",
+            "communization",
+            "cyber_council_planning"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "free_access",
         "culture": [
             "social_progressivism",
             "revolutionary_progressivism",
@@ -4400,30 +4439,32 @@ const ideologies = {
         ]
     },
     "Orthodox Marxism": {
-        "economics": "state_socialism",
+        "economics": [
+            "state_socialism",
+            "ghent_system"
+        ],
         "resource_management": [
-            "labor_vouchers",
-            "collective_distribution",
-            "Confiscatory_Taxation"
+            "state_enterprise_revenue",
+            "Confiscatory_Taxation",
+            "Progressive_Taxation"
         ],
         "culture": [
-            "social_progressivism",
             "proletarian_culture",
-            "progressivism",
-            "secular_humanism"
+            "secular_humanism",
+            "social_progressivism",
+            "progressivism"
         ],
-        "authority": [
-            "parliamentary_republic",
-            "semi_presidential",
-            "presidential"
-        ],
+        "authority": "parliamentary_republic",
         "nation": "Cosmopolitanism",
         "foreign": [
             "proletarian_internationalism",
             "Internationalism"
         ],
         "technology": "industrialism",
-        "social_control": "civil_libertarianism",
+        "social_control": [
+            "civil_libertarianism",
+            "rehabilitationism"
+        ],
         "territorial_organization": "centralism"
     },
     "Austromarxism": {
@@ -4462,11 +4503,10 @@ const ideologies = {
     "Bundism": {
         "economics": [
             "syndicalism",
-            "free_socialism",
             "guild_socialism"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "labor_vouchers",
             "Progressive_Taxation"
         ],
@@ -4527,11 +4567,13 @@ const ideologies = {
         ]
     },
     "Cyber-Councilism": {
-        "economics": "cybernetic_socialism",
+        "economics": [
+            "cyber_council_planning",
+            "cybernetic_socialism"
+        ],
         "resource_management": [
             "labor_vouchers",
-            "collective_distribution",
-            "commons_stewardship"
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -4570,12 +4612,12 @@ const ideologies = {
     },
     "Communalism": {
         "economics": [
-            "free_socialism",
+            "municipal_socialism",
             "gift_economy"
         ],
         "resource_management": [
             "commons_stewardship",
-            "collective_distribution"
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -4608,11 +4650,11 @@ const ideologies = {
     },
     "Minarcho-Socialism": {
         "economics": [
-            "free_socialism",
+            "social_solidarity_economy",
             "market_socialism"
         ],
         "resource_management": [
-            "collective_distribution",
+            "commons_stewardship",
             "labor_vouchers"
         ],
         "culture": "social_progressivism",
@@ -4621,12 +4663,13 @@ const ideologies = {
     },
     "Libertarian Socialism": {
         "economics": [
-            "free_socialism",
+            "communal_planning",
+            "municipal_socialism",
             "guild_socialism",
             "syndicalism"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "labor_vouchers"
         ],
         "culture": [
@@ -4652,10 +4695,10 @@ const ideologies = {
     },
     "Democratic Confederalism": {
         "economics": [
-            "free_socialism",
+            "municipal_socialism",
             "parecon"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "free_access",
         "culture": [
             "social_progressivism",
             "revolutionary_progressivism"
@@ -4676,7 +4719,7 @@ const ideologies = {
             "social_credit"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "Progressive_Taxation",
             "Confiscatory_Taxation"
         ],
@@ -4692,12 +4735,14 @@ const ideologies = {
     },
     "Eco-Socialism": {
         "economics": [
-            "free_socialism",
+            "municipal_socialism",
+            "communal_planning",
             "council_planning",
-            "parecon"
+            "parecon",
+            "cyber_council_planning"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "labor_vouchers"
         ],
         "culture": [
@@ -4763,10 +4808,11 @@ const ideologies = {
     },
     "Proutism": {
         "economics": [
-            "free_socialism",
+            "social_solidarity_economy",
+            "municipal_socialism",
             "market_socialism"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "commons_stewardship",
         "culture": [
             "progressivism",
             "social_progressivism"
@@ -4791,7 +4837,7 @@ const ideologies = {
         ],
         "resource_management": [
             "commons_stewardship",
-            "collective_distribution"
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -4819,12 +4865,12 @@ const ideologies = {
     "Libre Socialism": {
         "economics": [
             "gift_economy",
-            "free_socialism",
+            "autonomous_commoning",
             "social_solidarity_economy"
         ],
         "resource_management": [
             "commons_stewardship",
-            "collective_distribution",
+            "free_access",
             "Voluntaryism"
         ],
         "culture": [
@@ -4861,7 +4907,7 @@ const ideologies = {
         "economics": "parecon",
         "resource_management": [
             "labor_vouchers",
-            "collective_distribution"
+            "free_access"
         ],
         "culture": [
             "social_progressivism",
@@ -5077,7 +5123,7 @@ const ideologies = {
     "Cosmopolitan Distributism": {
         "economics": "social_distributism",
         "resource_management": [
-            "collective_distribution",
+            "commons_stewardship",
             "Progressive_Taxation"
         ],
         "culture": "social_progressivism",
@@ -5335,7 +5381,7 @@ const ideologies = {
     "Anarcho-Syndicalism": {
         "economics": "syndicalism",
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "labor_vouchers"
         ],
         "culture": [
@@ -5360,8 +5406,8 @@ const ideologies = {
     "Left-Agorism": {
         "economics": "countereconomics",
         "resource_management": [
-            "collective_distribution",
-            "Voluntaryism"
+            "Voluntaryism",
+            "commons_stewardship"
         ],
         "culture": [
             "social_progressivism",
@@ -5403,12 +5449,12 @@ const ideologies = {
     },
     "Anarcho-Communism": {
         "economics": [
-            "free_socialism",
+            "communal_planning",
             "gift_economy",
             "communization"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "commons_stewardship"
         ],
         "culture": [
@@ -5445,8 +5491,11 @@ const ideologies = {
         ]
     },
     "Solarpunk Anarchism": {
-        "economics": "free_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "municipal_socialism",
+            "gift_economy"
+        ],
+        "resource_management": "free_access",
         "culture": [
             "social_progressivism",
             "revolutionary_progressivism"
@@ -5483,9 +5532,9 @@ const ideologies = {
     "Insurrectionary Anarchism": {
         "economics": [
             "communization",
-            "free_socialism"
+            "communal_planning"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "free_access",
         "culture": [
             "postmodernism",
             "revolutionary_progressivism",
@@ -5502,7 +5551,7 @@ const ideologies = {
             "mutual_distributism",
             "utopian_socialism"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "free_access",
         "culture": "religious_traditionalism",
         "authority": "anarchism",
         "nation": "communitarianism",
@@ -5519,12 +5568,12 @@ const ideologies = {
     },
     "Platformism": {
         "economics": [
-            "free_socialism",
+            "communal_planning",
             "syndicalism",
             "communization"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "labor_vouchers"
         ],
         "culture": "proletarian_culture",
@@ -5623,8 +5672,11 @@ const ideologies = {
         ]
     },
     "Green Anarchism": {
-        "economics": "free_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "communal_planning",
+            "gift_economy"
+        ],
+        "resource_management": "free_access",
         "culture": [
             "social_progressivism",
             "revolutionary_progressivism"
@@ -5644,7 +5696,7 @@ const ideologies = {
     },
     "Anarcho-Primitivism": {
         "economics": [
-            "free_socialism",
+            "gift_economy",
             "barter_trade"
         ],
         "authority": "anarchism",
@@ -5655,7 +5707,7 @@ const ideologies = {
         "territorial_organization": "anti_organizationalism"
     },
     "Post-Anarchism": {
-        "economics": "free_socialism",
+        "economics": "autonomous_commoning",
         "culture": "postmodernism",
         "authority": "anarchism",
         "nation": "Cosmopolitanism",
@@ -5668,7 +5720,8 @@ const ideologies = {
     },
     "Post-left": {
         "economics": [
-            "free_socialism",
+            "autonomous_commoning",
+            "gift_economy",
             "communization",
             "countereconomics"
         ],
@@ -5689,7 +5742,7 @@ const ideologies = {
     },
     "Anarcho-Transhumanism": {
         "economics": [
-            "free_socialism",
+            "autonomous_commoning",
             "mutualism",
             "communization"
         ],
@@ -5708,9 +5761,9 @@ const ideologies = {
     "Ego-Communism": {
         "economics": [
             "communization",
-            "free_socialism"
+            "autonomous_commoning"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "free_access",
         "culture": [
             "amoralism",
             "postmodernism"
@@ -5956,11 +6009,12 @@ const ideologies = {
     },
     "Left-Accelerationism": {
         "economics": [
-            "free_socialism",
+            "autonomous_commoning",
             "cybernetic_socialism",
-            "communization"
+            "communization",
+            "cyber_council_planning"
         ],
-        "resource_management": "collective_distribution",
+        "resource_management": "free_access",
         "culture": [
             "social_progressivism",
             "revolutionary_progressivism",
@@ -6008,14 +6062,15 @@ const ideologies = {
     },
     "Biocosmism": {
         "economics": [
-            "free_socialism",
+            "autonomous_commoning",
             "communization",
             "gift_economy",
             "state_socialism",
-            "cybernetic_socialism"
+            "cybernetic_socialism",
+            "cyber_council_planning"
         ],
         "resource_management": [
-            "collective_distribution",
+            "free_access",
             "commons_stewardship",
             "labor_vouchers"
         ],
@@ -6054,8 +6109,11 @@ const ideologies = {
         "territorial_organization": "hypercentralism"
     },
     "Ingsoc": {
-        "economics": "state_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
+        "resource_management": "state_rationing",
         "culture": "postmodernism",
         "authority": "partocracy",
         "foreign": "Imperialism",
@@ -6064,8 +6122,11 @@ const ideologies = {
         "territorial_organization": "hypercentralism"
     },
     "Neo-Bolshevism": {
-        "economics": "state_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
+        "resource_management": "state_rationing",
         "authority": "partocracy",
         "foreign": "Imperialism",
         "technology": "industrialism",
@@ -6073,7 +6134,10 @@ const ideologies = {
         "territorial_organization": "hypercentralism"
     },
     "Obliteration of the Self": {
-        "economics": "state_socialism",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
         "culture": "alternative_modernism",
         "authority": "ethical_statism",
         "foreign": "Imperialism",
@@ -6152,8 +6216,11 @@ const ideologies = {
         "territorial_organization": "centralism"
     },
     "Burgundian System": {
-        "economics": "state_socialism",
-        "resource_management": "collective_distribution",
+        "economics": [
+            "command_planning",
+            "state_socialism"
+        ],
+        "resource_management": "state_rationing",
         "culture": "reactionary_modernism",
         "authority": [
             "stratocracy",
@@ -6798,7 +6865,6 @@ const iconSources = {
     "syndicalism": "https://commons.wikimedia.org/wiki/File:Hammer_Torch_and_Cog_Syndicalism.png",
     "market_socialism": "https://www.reddit.com/r/leftistvexillology/comments/1kqh025/market_socialism_flag3_versions/",
     "state_socialism": "https://polcompball.wiki/Socialism",
-    "free_socialism": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%9F%D0%A1%D0%A0%D0%9C.svg",
     "utopian_socialism": "https://www.reddit.com/r/leftistvexillology/comments/1cryitt/possible_flags_for_the_utopian_community_of/",
     "agrarian_socialism": "https://polcompball.wiki/Agrarian_Socialism",
     "feudalism": "https://en.wikipedia.org/wiki/File:Flag_of_medieval_France.png",
