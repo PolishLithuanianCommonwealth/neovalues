@@ -178,10 +178,6 @@
           "next": "state_capitalism"
         },
         {
-          "key": "e_soc_state_o2",
-          "next": "state_socialism"
-        },
-        {
           "key": "e_soc_state_o4",
           "next": "command_planning"
         },
@@ -429,9 +425,6 @@
     },
     {
       "id": "state_capitalism"
-    },
-    {
-      "id": "state_socialism"
     },
     {
       "id": "dirigisme"

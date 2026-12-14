@@ -34,7 +34,6 @@ const categoryValues = {
         "laissez_faire",
         "countereconomics",
         "state_capitalism",
-        "state_socialism",
         "communal_planning",
         "municipal_socialism",
         "autonomous_commoning",
@@ -257,7 +256,6 @@ const subCategories = {
             "countereconomics"
         ],
         "socialists": [
-            "state_socialism",
             "communization",
             "utopian_socialism",
             "syndicalism",
@@ -953,7 +951,7 @@ const ideologies = {
     },
     "Ethnocacerismo": {
         "economics": [
-            "state_socialism",
+            "command_planning",
             "agrarian_socialism"
         ],
         "resource_management": "state_rationing",
@@ -1076,10 +1074,7 @@ const ideologies = {
         "territorial_organization": "centralism"
     },
     "National Collectivism": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "resource_management": "state_rationing",
         "culture": "reactionary_modernism",
         "authority": "ethical_statism",
@@ -1434,7 +1429,7 @@ const ideologies = {
         ]
     },
     "Mladorossism": {
-        "economics": "state_socialism",
+        "economics": "command_planning",
         "culture": [
             "traditionalist_conservatism",
             "religious_traditionalism"
@@ -2762,7 +2757,8 @@ const ideologies = {
     },
     "Left Kemalism": {
         "economics": [
-            "state_socialism",
+            "dirigisme",
+            "command_planning",
             "market_socialism"
         ],
         "resource_management": "Confiscatory_Taxation",
@@ -2963,10 +2959,7 @@ const ideologies = {
         "foreign": "Non_Interventionism"
     },
     "National Bolshevism": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "resource_management": "state_rationing",
         "culture": [
             "perennial_traditionalism",
@@ -2984,7 +2977,7 @@ const ideologies = {
         "economics": [
             "market_socialism",
             "municipal_socialism",
-            "state_socialism"
+            "command_planning"
         ],
         "culture": "social_progressivism",
         "authority": [
@@ -3000,7 +2993,7 @@ const ideologies = {
         "social_control": "rehabilitationism"
     },
     "Conservative Socialism": {
-        "economics": "state_socialism",
+        "economics": "command_planning",
         "resource_management": "Confiscatory_Taxation",
         "culture": [
             "conservatism",
@@ -3014,7 +3007,7 @@ const ideologies = {
         "foreign": "Realpolitik"
     },
     "Paleosocialism": {
-        "economics": "state_socialism",
+        "economics": "command_planning",
         "resource_management": "Confiscatory_Taxation",
         "culture": "paleoconservatism",
         "nation": [
@@ -3089,10 +3082,7 @@ const ideologies = {
         ]
     },
     "Left-Eurasianism": {
-        "economics": [
-            "state_socialism",
-            "command_planning"
-        ],
+        "economics": "command_planning",
         "resource_management": "state_rationing",
         "culture": "alternative_modernism",
         "authority": "partocracy",
@@ -3134,7 +3124,7 @@ const ideologies = {
     "Mugabeism": {
         "economics": [
             "agrarian_socialism",
-            "state_socialism"
+            "command_planning"
         ],
         "resource_management": [
             "Confiscatory_Taxation",
@@ -3162,7 +3152,7 @@ const ideologies = {
     },
     "Old Left-Populism": {
         "economics": [
-            "state_socialism",
+            "command_planning",
             "agrarian_socialism"
         ],
         "resource_management": "Confiscatory_Taxation",
@@ -3217,7 +3207,7 @@ const ideologies = {
         ]
     },
     "American Technocracy": {
-        "economics": "state_socialism",
+        "economics": "command_planning",
         "resource_management": "state_rationing",
         "culture": "progressivism",
         "authority": "technocracy",
@@ -3229,7 +3219,7 @@ const ideologies = {
     },
     "Fabian Socialism": {
         "economics": [
-            "state_socialism",
+            "command_planning",
             "dirigisme"
         ],
         "resource_management": "Progressive_Taxation",
@@ -3286,7 +3276,7 @@ const ideologies = {
     },
     "Labor Zionism": {
         "economics": [
-            "state_socialism",
+            "command_planning",
             "social_corporatism",
             "agrarian_socialism"
         ],
@@ -3837,10 +3827,7 @@ const ideologies = {
         ]
     },
     "Juche": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "resource_management": [
             "state_rationing",
             "state_enterprise_revenue"
@@ -3859,7 +3846,6 @@ const ideologies = {
     "Mao Zedong Thought": {
         "economics": [
             "agrarian_socialism",
-            "state_socialism",
             "command_planning"
         ],
         "resource_management": [
@@ -3908,7 +3894,7 @@ const ideologies = {
         ]
     },
     "Trotskyism": {
-        "economics": "state_socialism",
+        "economics": "command_planning",
         "resource_management": [
             "free_access",
             "state_rationing",
@@ -3934,10 +3920,7 @@ const ideologies = {
         ]
     },
     "Marxism-Leninism": {
-        "economics": [
-            "state_socialism",
-            "command_planning"
-        ],
+        "economics": "command_planning",
         "resource_management": [
             "state_enterprise_revenue",
             "state_rationing"
@@ -3970,7 +3953,6 @@ const ideologies = {
     "Stalinism": {
         "economics": [
             "command_planning",
-            "state_socialism",
             "state_capitalism"
         ],
         "resource_management": [
@@ -4042,7 +4024,7 @@ const ideologies = {
     "Luxemburgism": {
         "economics": [
             "council_planning",
-            "state_socialism"
+            "command_planning"
         ],
         "resource_management": [
             "labor_vouchers",
@@ -4087,10 +4069,7 @@ const ideologies = {
         ]
     },
     "Hoxhaism": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "resource_management": [
             "state_rationing",
             "state_enterprise_revenue"
@@ -4104,9 +4083,8 @@ const ideologies = {
     },
     "Castroism": {
         "economics": [
-            "state_socialism",
-            "state_capitalism",
-            "command_planning"
+            "command_planning",
+            "state_capitalism"
         ],
         "resource_management": [
             "state_enterprise_revenue",
@@ -4127,7 +4105,6 @@ const ideologies = {
     "Guevarism": {
         "economics": [
             "command_planning",
-            "state_socialism",
             "agrarian_socialism"
         ],
         "resource_management": [
@@ -4200,10 +4177,7 @@ const ideologies = {
         "technology": "industrialism"
     },
     "National Communism": {
-        "economics": [
-            "state_socialism",
-            "command_planning"
-        ],
+        "economics": "command_planning",
         "resource_management": [
             "state_rationing",
             "state_enterprise_revenue"
@@ -4221,10 +4195,9 @@ const ideologies = {
     },
     "Ho Chi Minh Thought": {
         "economics": [
-            "state_socialism",
+            "command_planning",
             "dirigisme",
-            "agrarian_socialism",
-            "command_planning"
+            "agrarian_socialism"
         ],
         "resource_management": [
             "state_rationing",
@@ -4440,7 +4413,7 @@ const ideologies = {
     },
     "Orthodox Marxism": {
         "economics": [
-            "state_socialism",
+            "command_planning",
             "ghent_system"
         ],
         "resource_management": [
@@ -4469,8 +4442,9 @@ const ideologies = {
     },
     "Austromarxism": {
         "economics": [
-            "state_socialism",
-            "market_socialism"
+            "command_planning",
+            "market_socialism",
+            "municipal_socialism"
         ],
         "resource_management": [
             "Progressive_Taxation",
@@ -6065,7 +6039,7 @@ const ideologies = {
             "autonomous_commoning",
             "communization",
             "gift_economy",
-            "state_socialism",
+            "command_planning",
             "cybernetic_socialism",
             "cyber_council_planning"
         ],
@@ -6109,10 +6083,7 @@ const ideologies = {
         "territorial_organization": "hypercentralism"
     },
     "Ingsoc": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "resource_management": "state_rationing",
         "culture": "postmodernism",
         "authority": "partocracy",
@@ -6122,10 +6093,7 @@ const ideologies = {
         "territorial_organization": "hypercentralism"
     },
     "Neo-Bolshevism": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "resource_management": "state_rationing",
         "authority": "partocracy",
         "foreign": "Imperialism",
@@ -6134,10 +6102,7 @@ const ideologies = {
         "territorial_organization": "hypercentralism"
     },
     "Obliteration of the Self": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "culture": "alternative_modernism",
         "authority": "ethical_statism",
         "foreign": "Imperialism",
@@ -6216,10 +6181,7 @@ const ideologies = {
         "territorial_organization": "centralism"
     },
     "Burgundian System": {
-        "economics": [
-            "command_planning",
-            "state_socialism"
-        ],
+        "economics": "command_planning",
         "resource_management": "state_rationing",
         "culture": "reactionary_modernism",
         "authority": [
@@ -6864,7 +6826,6 @@ const iconSources = {
     "guild_socialism": "https://www.reddit.com/r/leftistvexillology/comments/1cex7kz/my_take_on_a_flag_for_guild_socialism/",
     "syndicalism": "https://commons.wikimedia.org/wiki/File:Hammer_Torch_and_Cog_Syndicalism.png",
     "market_socialism": "https://www.reddit.com/r/leftistvexillology/comments/1kqh025/market_socialism_flag3_versions/",
-    "state_socialism": "https://polcompball.wiki/Socialism",
     "utopian_socialism": "https://www.reddit.com/r/leftistvexillology/comments/1cryitt/possible_flags_for_the_utopian_community_of/",
     "agrarian_socialism": "https://polcompball.wiki/Agrarian_Socialism",
     "feudalism": "https://en.wikipedia.org/wiki/File:Flag_of_medieval_France.png",
